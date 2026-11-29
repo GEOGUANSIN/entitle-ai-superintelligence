@@ -336,6 +336,63 @@
       renderDock();
     });
   }
+  function fillArgument(body, entry) {
+    var heading = document.createElement("h2");
+    heading.textContent = entry.title;
+    body.appendChild(heading);
+    if (entry.name) {
+      var name = document.createElement("p");
+      name.className = "card-en";
+      name.textContent = entry.name;
+      body.appendChild(name);
+    }
+    if (entry.place) {
+      var place = document.createElement("p");
+      place.className = "card-meta";
+      place.textContent = entry.place;
+      body.appendChild(place);
+    }
+    var block = document.createElement("div");
+    block.innerHTML = entry.html;
+    body.appendChild(block);
+    if (entry.priors) {
+      var label = document.createElement("h3");
+      label.textContent = "块内点名";
+      var priors = document.createElement("p");
+      priors.textContent = entry.priors;
+      body.appendChild(label);
+      body.appendChild(priors);
+    }
+  }
+  function openArguments(ids, asSet) {
+    var chosen = ids.filter(Boolean).slice(0, 3);
+    if (!chosen.length) return;
+    if (asSet) openCards = [];
+    chosen.forEach(function (id) {
+      remember({
+        key: "arg:" + id,
+        kicker: "论证",
+        wait: true,
+        fill: function (body) { body.innerHTML = '<p class="card-wait">卡片载入中</p>'; }
+      }, false);
+    });
+    loadJson("arguments.json").then(function (data) {
+      chosen.forEach(function (id) {
+        var entry = data[id];
+        var slot = openCards.find(function (item) { return item.key === "arg:" + id; });
+        if (!slot) return;
+        slot.wait = false;
+        slot.fill = entry ? function (body) { fillArgument(body, entry); } : function (body) {
+          var missing = document.createElement("p");
+          missing.textContent = "这条论证没有载入。";
+          body.appendChild(missing);
+        };
+      });
+      renderDock();
+    }).catch(function () {
+      renderDock();
+    });
+  }
   function openNote(link) {
     var id = (link.getAttribute("href") || "").replace(/^#/, "");
     var source = document.getElementById(id);
@@ -366,6 +423,11 @@
     }
     var info = event.target.closest("button.info");
     if (info) {
+      var argumentIds = (info.getAttribute("data-argument") || "").split("|").filter(Boolean);
+      if (argumentIds.length) {
+        openArguments(argumentIds, argumentIds.length > 1);
+        return;
+      }
       var glossaryIds = (info.getAttribute("data-glossary") || "").split("|").filter(Boolean);
       openGlossary(glossaryIds, glossaryIds.length > 1);
       return;
