@@ -156,9 +156,31 @@ nav.toc.is-collapsed ol,
 nav.toc.is-collapsed p span { display: none; }
 nav.toc.is-collapsed p { margin: 0; }
 nav.toc ol { margin: 0; padding-left: 1.2em; }
-article :is(h1, h2, h3, h4) { scroll-margin-top: var(--scroll-pad, 96px); }
+article :is(h1, h2, h3, h4),
+figure.plate { scroll-margin-top: var(--scroll-pad, 96px); }
+figure.plate { margin: 1.6em 0 2em; }
+figure.plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid #e3dcd2;
+}
+figure.plate figcaption {
+  margin-top: 0.55em;
+  font-size: 15px;
+  line-height: 1.6;
+}
+figure.plate .fignum { font-weight: 650; margin-right: 0.4em; }
+figure.plate .fignote {
+  margin: 0.35em 0 0;
+  color: #3c362f;
+  font-size: 14px;
+  line-height: 1.7;
+}
 nav.toc .toc-h3 { margin-left: 1em; }
-nav.toc .toc-h4 { margin-left: 2em; }
+nav.toc .toc-h4,
+nav.toc .toc-fig { margin-left: 1em; }
 nav.pager {
   display: flex;
   justify-content: space-between;
