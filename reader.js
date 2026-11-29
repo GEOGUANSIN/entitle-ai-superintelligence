@@ -100,6 +100,7 @@
   document.body.appendChild(dock);
   var openCards = [];
   var libraries = {};
+  var zTop = 40;
   function loadJson(name) {
     if (libraries[name]) return Promise.resolve(libraries[name]);
     return fetch(new URL("../" + name, document.baseURI).href).then(function (res) {
@@ -109,10 +110,6 @@
       libraries[name] = data;
       return data;
     });
-  }
-  function syncDock() {
-    var height = openCards.length ? dock.offsetHeight : 0;
-    document.body.style.paddingBottom = height ? height + 28 + "px" : "";
   }
   function pane(card) {
     var item = document.createElement("article");
@@ -140,17 +137,84 @@
     item.appendChild(body);
     return item;
   }
+  function layoutCards(items) {
+    var margin = 16;
+    var bottom = window.innerHeight - margin;
+    var parked = 0;
+    for (var index = openCards.length - 1; index >= 0; index--) {
+      var card = openCards[index];
+      var item = items[index];
+      item.style.zIndex = String(card.z || 30 + index);
+      if (card.moved) {
+        item.style.left = card.x + "px";
+        item.style.top = card.y + "px";
+        continue;
+      }
+      var y = bottom - item.offsetHeight;
+      if (y < margin) {
+        y = margin + parked * 46;
+        parked += 1;
+      } else {
+        bottom = y - 10;
+      }
+      card.x = Math.max(margin, window.innerWidth - item.offsetWidth - margin);
+      card.y = y;
+      item.style.left = card.x + "px";
+      item.style.top = card.y + "px";
+    }
+  }
+  function bindDrag(item, card) {
+    var bar = item.querySelector(".card-bar");
+    bar.addEventListener("pointerdown", function (event) {
+      if (event.button !== 0 || event.target.closest(".card-close")) return;
+      event.preventDefault();
+      var rect = item.getBoundingClientRect();
+      var dx = event.clientX - rect.left;
+      var dy = event.clientY - rect.top;
+      card.moved = true;
+      card.z = ++zTop;
+      item.style.zIndex = String(card.z);
+      item.classList.add("is-dragging");
+      function move(e) {
+        var x = e.clientX - dx;
+        var y = e.clientY - dy;
+        x = Math.max(8, Math.min(window.innerWidth - item.offsetWidth - 8, x));
+        y = Math.max(8, Math.min(window.innerHeight - 48, y));
+        card.x = x;
+        card.y = y;
+        item.style.left = x + "px";
+        item.style.top = y + "px";
+      }
+      function end() {
+        document.removeEventListener("pointermove", move);
+        document.removeEventListener("pointerup", end);
+        item.classList.remove("is-dragging");
+      }
+      document.addEventListener("pointermove", move);
+      document.addEventListener("pointerup", end);
+    });
+  }
   function renderDock() {
     dock.replaceChildren();
-    openCards.forEach(function (card) { dock.appendChild(pane(card)); });
-    syncDock();
+    var items = openCards.map(function (card) {
+      var item = pane(card);
+      dock.appendChild(item);
+      bindDrag(item, card);
+      return item;
+    });
+    layoutCards(items);
   }
   function remember(card, asSet) {
-    if (asSet) {
-      openCards = [];
-    }
+    if (asSet) openCards = [];
     var existing = openCards.findIndex(function (item) { return item.key === card.key; });
-    if (existing >= 0) openCards.splice(existing, 1);
+    if (existing >= 0) {
+      var prior = openCards[existing];
+      card.x = prior.x;
+      card.y = prior.y;
+      card.moved = prior.moved;
+      card.z = prior.z;
+      openCards.splice(existing, 1);
+    }
     openCards.push(card);
     while (openCards.length > 3) openCards.shift();
     renderDock();
@@ -325,7 +389,11 @@
       renderDock();
     }
   });
-  if (window.ResizeObserver) new ResizeObserver(syncDock).observe(dock);
+  window.addEventListener("resize", function () {
+    layoutCards(openCards.map(function (card) {
+      return dock.querySelector('.card-pane[data-key="' + CSS.escape(card.key) + '"]');
+    }));
+  });
   window.addEventListener("resize", sync);
   if (window.ResizeObserver && header) new ResizeObserver(sync).observe(header);
   if (window.ResizeObserver && toc) new ResizeObserver(sync).observe(toc);

@@ -290,8 +290,7 @@ pre.source {
   nav.toc.is-collapsed { max-height: none; }
   main.reader-layout article,
   main.reader-layout nav.pager { padding-left: 0; padding-right: 0; }
-  .card-dock { left: 8px; right: 8px; bottom: 8px; }
-  .card-pane { max-height: 24vh; }
+  .card-pane { max-height: 34vh; }
 }
 button.cite {
   display: inline;
@@ -305,43 +304,22 @@ button.cite {
   cursor: pointer;
 }
 button.info {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 1.15em;
-  height: 1.15em;
-  margin: 0 0.12em;
+  display: inline;
   padding: 0;
-  border: 1px solid #8a8176;
-  border-radius: 50%;
-  background: #f6f3ed;
-  color: #6f675e;
-  font-family: Palatino, Georgia, serif;
-  font-size: 0.68em;
-  font-style: italic;
-  line-height: 1;
-  vertical-align: super;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-decoration: underline dotted #8a8176;
+  text-underline-offset: 0.18em;
   cursor: pointer;
 }
 a.footnote-ref { cursor: pointer; }
-.card-dock {
-  position: fixed;
-  z-index: 25;
-  left: 16px;
-  right: 16px;
-  bottom: 14px;
-  display: flex;
-  justify-content: flex-end;
-  align-items: stretch;
-  gap: 10px;
-  pointer-events: none;
-}
 .card-dock:empty { display: none; }
 .card-pane {
-  pointer-events: auto;
-  flex: 1 1 18em;
-  max-width: 28em;
-  min-width: 0;
+  position: fixed;
+  z-index: 30;
+  width: min(26em, calc(100vw - 24px));
   max-height: min(42vh, 24em);
   display: flex;
   flex-direction: column;
@@ -351,7 +329,16 @@ a.footnote-ref { cursor: pointer; }
   border: 1px solid #d9d0c4;
   box-shadow: 0 12px 40px rgba(28, 26, 23, 0.16);
 }
-.card-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.card-pane.is-dragging { box-shadow: 0 18px 48px rgba(28, 26, 23, 0.22); }
+.card-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: grab;
+  touch-action: none;
+}
+.card-pane.is-dragging .card-bar { cursor: grabbing; }
 .card-kicker { margin: 0; font-size: 13px; letter-spacing: 0.08em; color: #6f675e; }
 .card-close {
   padding: 3px 10px;
