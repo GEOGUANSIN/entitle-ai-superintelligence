@@ -59,6 +59,22 @@
       document.body.classList.remove("lightbox-open");
     }
     plates.forEach(function (source) {
+      var figure = source.closest("figure");
+      if (figure && !(source.complete && source.naturalWidth)) {
+        figure.classList.add("is-loading");
+        var buffer = document.createElement("p");
+        buffer.className = "figure-buffer";
+        buffer.textContent = "插图加载中";
+        source.after(buffer);
+        source.addEventListener("load", function () {
+          figure.classList.remove("is-loading");
+          buffer.remove();
+        });
+        source.addEventListener("error", function () {
+          figure.classList.add("is-error");
+          buffer.textContent = "插图未能载入";
+        });
+      }
       source.tabIndex = 0;
       source.setAttribute("role", "button");
       source.title = "点击放大";

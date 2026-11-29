@@ -168,6 +168,9 @@ nav.toc ol { margin: 0; padding-left: 1.2em; }
 article :is(h1, h2, h3, h4),
 figure.plate { scroll-margin-top: var(--scroll-pad, 96px); }
 figure.plate { margin: 1.6em 0 2em; }
+figure.plate.is-loading { display: grid; }
+figure.plate.is-loading > img,
+figure.plate.is-loading > .figure-buffer { grid-area: 1 / 1; }
 figure.plate img {
   display: block;
   width: 100%;
@@ -175,6 +178,29 @@ figure.plate img {
   background: #fff;
   border: 1px solid #e3dcd2;
   cursor: zoom-in;
+}
+figure.plate.is-loading > img {
+  min-height: 18em;
+  color: transparent;
+  background: linear-gradient(90deg, #efeae3 25%, #f7f4ef 37%, #efeae3 63%);
+  background-size: 400% 100%;
+  animation: figure-buffer 1.4s ease infinite;
+}
+figure.plate .figure-buffer {
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  color: #6f675e;
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  pointer-events: none;
+}
+figure.plate.is-error > img { animation: none; background: #efeae3; }
+@keyframes figure-buffer {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
 }
 figure.plate figcaption::after {
   content: " · 点击放大";
