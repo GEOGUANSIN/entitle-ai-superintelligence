@@ -94,89 +94,238 @@
       if (event.key === "Escape" && !lightbox.hidden) closePlate();
     });
   }
-  var cites = document.querySelectorAll("button.cite");
-  if (cites.length) {
-    var wiki = document.createElement("aside");
-    wiki.className = "wiki";
-    wiki.hidden = true;
-    wiki.setAttribute("aria-label", "文献卡片");
-    wiki.innerHTML = '<div class="wiki-bar"><p class="wiki-kicker">文献卡片</p><button type="button" class="wiki-close">关闭</button></div><div class="wiki-switch" hidden></div><div class="wiki-body"></div>';
-    document.body.appendChild(wiki);
-    var wikiBody = wiki.querySelector(".wiki-body");
-    var switcher = wiki.querySelector(".wiki-switch");
-    var library = null;
-    function loadCards() {
-      if (library) return Promise.resolve(library);
-      return fetch(new URL("../cards.json", document.baseURI).href).then(function (res) {
-        if (!res.ok) throw new Error("cards");
-        return res.json();
-      }).then(function (data) {
-        library = data;
-        return data;
-      });
-    }
-    function showCard(card) {
-      wikiBody.replaceChildren();
-      var heading = document.createElement("h2");
-      heading.textContent = card.title;
-      wikiBody.appendChild(heading);
-      card.sections.forEach(function (section) {
-        var label = document.createElement("h3");
-        label.textContent = section.heading;
-        var block = document.createElement("div");
-        block.innerHTML = section.html;
-        wikiBody.appendChild(label);
-        wikiBody.appendChild(block);
-      });
-      wikiBody.scrollTop = 0;
-    }
-    function openWiki(ids) {
-      wiki.hidden = false;
-      wikiBody.innerHTML = '<p class="wiki-wait">卡片载入中</p>';
-      switcher.hidden = true;
-      switcher.replaceChildren();
-      loadCards().then(function (data) {
-        var found = ids.map(function (id) { return data[id]; }).filter(Boolean);
-        if (!found.length) {
-          wikiBody.innerHTML = "<p>这张卡片没有载入。</p>";
-          return;
-        }
-        if (found.length > 1) {
-          switcher.hidden = false;
-          found.forEach(function (card, index) {
-            var choice = document.createElement("button");
-            choice.type = "button";
-            choice.textContent = card.title;
-            if (index === 0) choice.className = "is-current";
-            choice.addEventListener("click", function () {
-              switcher.querySelectorAll("button").forEach(function (item) { item.className = ""; });
-              choice.className = "is-current";
-              showCard(card);
-            });
-            switcher.appendChild(choice);
-          });
-        }
-        showCard(found[0]);
-      }).catch(function () {
-        wikiBody.innerHTML = "<p>卡片未能载入。</p>";
-      });
-    }
-    function closeWiki() { wiki.hidden = true; }
-    cites.forEach(function (cite) {
-      cite.addEventListener("click", function () {
-        openWiki(cite.getAttribute("data-cards").split(/\s+/));
-      });
-    });
-    wiki.querySelector(".wiki-close").addEventListener("click", closeWiki);
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && !wiki.hidden) closeWiki();
-    });
-    document.addEventListener("click", function (event) {
-      if (wiki.hidden || !event.target.closest) return;
-      if (event.target.closest(".wiki") || event.target.closest("button.cite")) return;
-      closeWiki();
+  var dock = document.createElement("div");
+  dock.className = "card-dock";
+  dock.setAttribute("aria-label", "打开的卡片");
+  document.body.appendChild(dock);
+  var openCards = [];
+  var libraries = {};
+  function loadJson(name) {
+    if (libraries[name]) return Promise.resolve(libraries[name]);
+    return fetch(new URL("../" + name, document.baseURI).href).then(function (res) {
+      if (!res.ok) throw new Error(name);
+      return res.json();
+    }).then(function (data) {
+      libraries[name] = data;
+      return data;
     });
   }
+  function syncDock() {
+    var height = openCards.length ? dock.offsetHeight : 0;
+    document.body.style.paddingBottom = height ? height + 28 + "px" : "";
+  }
+  function pane(card) {
+    var item = document.createElement("article");
+    item.className = "card-pane";
+    item.dataset.key = card.key;
+    var bar = document.createElement("div");
+    bar.className = "card-bar";
+    var kicker = document.createElement("p");
+    kicker.className = "card-kicker";
+    kicker.textContent = card.kicker;
+    var close = document.createElement("button");
+    close.type = "button";
+    close.className = "card-close";
+    close.textContent = "关闭";
+    bar.appendChild(kicker);
+    bar.appendChild(close);
+    var body = document.createElement("div");
+    body.className = "card-body";
+    if (card.wait) {
+      body.innerHTML = '<p class="card-wait">卡片载入中</p>';
+    } else {
+      card.fill(body);
+    }
+    item.appendChild(bar);
+    item.appendChild(body);
+    return item;
+  }
+  function renderDock() {
+    dock.replaceChildren();
+    openCards.forEach(function (card) { dock.appendChild(pane(card)); });
+    syncDock();
+  }
+  function remember(card, asSet) {
+    if (asSet) {
+      openCards = [];
+    }
+    var existing = openCards.findIndex(function (item) { return item.key === card.key; });
+    if (existing >= 0) openCards.splice(existing, 1);
+    openCards.push(card);
+    while (openCards.length > 3) openCards.shift();
+    renderDock();
+  }
+  function fillReference(body, card) {
+    var heading = document.createElement("h2");
+    heading.textContent = card.title;
+    body.appendChild(heading);
+    card.sections.forEach(function (section) {
+      var label = document.createElement("h3");
+      label.textContent = section.heading;
+      var block = document.createElement("div");
+      block.innerHTML = section.html;
+      body.appendChild(label);
+      body.appendChild(block);
+    });
+  }
+  function fillGlossary(body, entry) {
+    var heading = document.createElement("h2");
+    heading.textContent = entry.term;
+    body.appendChild(heading);
+    if (entry.english) {
+      var en = document.createElement("p");
+      en.className = "card-en";
+      en.textContent = entry.english;
+      body.appendChild(en);
+    }
+    var label = document.createElement("h3");
+    label.textContent = "释义";
+    var definition = document.createElement("p");
+    definition.textContent = entry.definition;
+    body.appendChild(label);
+    body.appendChild(definition);
+    if (entry.note) {
+      var noteLabel = document.createElement("h3");
+      noteLabel.textContent = "辨析";
+      var note = document.createElement("p");
+      note.textContent = entry.note;
+      body.appendChild(noteLabel);
+      body.appendChild(note);
+    }
+    var place = document.createElement("p");
+    place.className = "card-meta";
+    var bits = [];
+    if (entry.definitionNo) bits.push("定义 " + entry.definitionNo);
+    if (entry.chapter) bits.push("第" + entry.chapter + "章");
+    place.textContent = bits.join(" · ");
+    if (place.textContent) body.appendChild(place);
+  }
+  function openReferences(ids, asSet) {
+    var chosen = ids.filter(Boolean).slice(0, 3);
+    if (!chosen.length) return;
+    if (asSet) openCards = [];
+    chosen.forEach(function (id) {
+      remember({
+        key: "ref:" + id,
+        kicker: "文献",
+        wait: true,
+        fill: function (body) { body.innerHTML = '<p class="card-wait">卡片载入中</p>'; }
+      }, false);
+    });
+    loadJson("cards.json").then(function (data) {
+      chosen.forEach(function (id) {
+        var card = data[id];
+        var slot = openCards.find(function (item) { return item.key === "ref:" + id; });
+        if (!slot) return;
+        if (!card) {
+          slot.wait = false;
+          slot.fill = function (body) {
+            var missing = document.createElement("p");
+            missing.textContent = "这张卡片没有载入。";
+            body.appendChild(missing);
+          };
+          return;
+        }
+        slot.wait = false;
+        slot.fill = function (body) { fillReference(body, card); };
+      });
+      renderDock();
+    }).catch(function () {
+      chosen.forEach(function (id) {
+        var slot = openCards.find(function (item) { return item.key === "ref:" + id; });
+        if (!slot) return;
+        slot.fill = function (body) {
+          var missing = document.createElement("p");
+          missing.textContent = "卡片未能载入。";
+          body.appendChild(missing);
+        };
+      });
+      renderDock();
+    });
+  }
+  function openGlossary(ids, asSet) {
+    var chosen = ids.filter(Boolean).slice(0, 3);
+    if (!chosen.length) return;
+    if (asSet) openCards = [];
+    chosen.forEach(function (id) {
+      remember({
+        key: "gloss:" + id,
+        kicker: "术语",
+        wait: true,
+        fill: function (body) { body.innerHTML = '<p class="card-wait">卡片载入中</p>'; }
+      }, false);
+    });
+    loadJson("glossary.json").then(function (data) {
+      chosen.forEach(function (id) {
+        var entry = data[id];
+        var slot = openCards.find(function (item) { return item.key === "gloss:" + id; });
+        if (!slot) return;
+        slot.wait = false;
+        slot.fill = entry ? function (body) { fillGlossary(body, entry); } : function (body) {
+          var missing = document.createElement("p");
+          missing.textContent = "这条术语没有载入。";
+          body.appendChild(missing);
+        };
+      });
+      renderDock();
+    }).catch(function () {
+      renderDock();
+    });
+  }
+  function openNote(link) {
+    var id = (link.getAttribute("href") || "").replace(/^#/, "");
+    var source = document.getElementById(id);
+    if (!source) return;
+    var number = (link.textContent || "").trim() || id;
+    remember({
+      key: "note:" + id,
+      kicker: "注释",
+      fill: function (body) {
+        var heading = document.createElement("h2");
+        heading.textContent = "注 " + number;
+        var block = document.createElement("div");
+        block.innerHTML = source.innerHTML;
+        block.querySelectorAll(".footnote-back").forEach(function (back) { back.remove(); });
+        body.appendChild(heading);
+        body.appendChild(block);
+      }
+    }, false);
+  }
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest) return;
+    var closer = event.target.closest(".card-close");
+    if (closer) {
+      var key = closer.closest(".card-pane").dataset.key;
+      openCards = openCards.filter(function (item) { return item.key !== key; });
+      renderDock();
+      return;
+    }
+    var info = event.target.closest("button.info");
+    if (info) {
+      var glossaryIds = (info.getAttribute("data-glossary") || "").split("|").filter(Boolean);
+      openGlossary(glossaryIds, glossaryIds.length > 1);
+      return;
+    }
+    var cite = event.target.closest("button.cite");
+    if (cite) {
+      var citeIds = (cite.getAttribute("data-cards") || "").split(/\s+/).filter(Boolean);
+      openReferences(citeIds, citeIds.length > 1);
+      return;
+    }
+    var note = event.target.closest("a.footnote-ref");
+    if (note) {
+      event.preventDefault();
+      openNote(note);
+    }
+  });
+  document.addEventListener("keydown", function (event) {
+    var lightbox = document.querySelector(".lightbox");
+    if (event.key === "Escape" && openCards.length && !(lightbox && !lightbox.hidden)) {
+      openCards.pop();
+      renderDock();
+    }
+  });
+  if (window.ResizeObserver) new ResizeObserver(syncDock).observe(dock);
   window.addEventListener("resize", sync);
   if (window.ResizeObserver && header) new ResizeObserver(sync).observe(header);
   if (window.ResizeObserver && toc) new ResizeObserver(sync).observe(toc);
