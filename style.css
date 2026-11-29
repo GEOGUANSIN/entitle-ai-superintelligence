@@ -290,4 +290,57 @@ pre.source {
   nav.toc.is-collapsed { max-height: none; }
   main.reader-layout article,
   main.reader-layout nav.pager { padding-left: 0; padding-right: 0; }
+  aside.wiki { right: 12px; bottom: 12px; }
 }
+button.cite {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-decoration: underline dotted #8a8176;
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+}
+aside.wiki {
+  position: fixed;
+  z-index: 25;
+  right: 22px;
+  bottom: 22px;
+  width: min(28em, calc(100vw - 28px));
+  max-height: min(72vh, 40em);
+  display: flex;
+  flex-direction: column;
+  padding: 14px 16px 16px;
+  background: #fbf8f3;
+  color: #1c1a17;
+  border: 1px solid #d9d0c4;
+  box-shadow: 0 12px 40px rgba(28, 26, 23, 0.16);
+}
+aside.wiki[hidden] { display: none; }
+.wiki-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.wiki-kicker { margin: 0; font-size: 13px; letter-spacing: 0.08em; color: #6f675e; }
+.wiki-close {
+  padding: 4px 10px;
+  border: 1px solid #c8bfb4;
+  background: transparent;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+.wiki-switch { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.wiki-switch button {
+  padding: 3px 8px;
+  border: 1px solid #d9d0c4;
+  background: transparent;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.wiki-switch button.is-current { background: #1c1a17; color: #f6f3ed; }
+.wiki-body { overflow: auto; margin-top: 8px; font-size: 15px; line-height: 1.65; }
+.wiki-body h2 { margin: 0.2em 0 0.35em; font-size: 20px; line-height: 1.35; }
+.wiki-body h3 { margin: 0.9em 0 0.2em; font-size: 13px; letter-spacing: 0.08em; color: #6f675e; }
+.wiki-body p { margin: 0.35em 0; }
+.wiki-wait { color: #6f675e; }
