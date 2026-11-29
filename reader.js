@@ -33,6 +33,51 @@
 
   bind(header, header && header.querySelector(".bar-toggle"), "reader-bar-collapsed", "展开导航", "收起");
   bind(toc, toc && toc.querySelector(".toc-toggle"), "reader-toc-collapsed", "打开", "收起");
+
+  var plates = document.querySelectorAll("figure.plate img");
+  if (plates.length) {
+    var lightbox = document.createElement("div");
+    lightbox.className = "lightbox";
+    lightbox.hidden = true;
+    lightbox.innerHTML = '<button type="button" class="lightbox-close">关闭</button><img alt=""><p></p>';
+    document.body.appendChild(lightbox);
+    var large = lightbox.querySelector("img");
+    var caption = lightbox.querySelector("p");
+    function openPlate(source) {
+      var figure = source.closest("figure");
+      var label = figure && figure.querySelector("figcaption");
+      large.src = source.currentSrc || source.src;
+      large.alt = source.alt || "";
+      caption.textContent = label ? label.textContent.replace(/\s+/g, " ").trim() : "";
+      lightbox.hidden = false;
+      lightbox.scrollTop = 0;
+      document.body.classList.add("lightbox-open");
+    }
+    function closePlate() {
+      lightbox.hidden = true;
+      large.removeAttribute("src");
+      document.body.classList.remove("lightbox-open");
+    }
+    plates.forEach(function (source) {
+      source.tabIndex = 0;
+      source.setAttribute("role", "button");
+      source.title = "点击放大";
+      source.addEventListener("click", function () { openPlate(source); });
+      source.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          openPlate(source);
+        }
+      });
+    });
+    lightbox.querySelector(".lightbox-close").addEventListener("click", closePlate);
+    lightbox.addEventListener("click", function (event) {
+      if (event.target === lightbox) closePlate();
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && !lightbox.hidden) closePlate();
+    });
+  }
   window.addEventListener("resize", sync);
   if (window.ResizeObserver && header) new ResizeObserver(sync).observe(header);
   if (window.ResizeObserver && toc) new ResizeObserver(sync).observe(toc);
