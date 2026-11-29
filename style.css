@@ -1,0 +1,133 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: #1c1a17;
+  background: #f6f3ed;
+  font-family: "Songti SC", "Noto Serif SC", "Source Han Serif SC", Palatino, "Palatino Linotype", serif;
+  font-size: 18px;
+  line-height: 1.85;
+}
+a { color: inherit; }
+header.cover, header.reader {
+  padding: 28px 7vw 20px;
+  border-bottom: 1px solid #e3dcd2;
+  background: #f6f3ed;
+}
+.kicker, .home, .tools {
+  margin: 0 0 12px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: #6f675e;
+}
+.home { letter-spacing: 0; }
+.home a, .tools a { color: #6f675e; }
+h1 {
+  margin: 0;
+  max-width: 18em;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.en {
+  margin: 10px 0 0;
+  font-family: Palatino, "Iowan Old Style", Georgia, serif;
+  font-size: 16px;
+  color: #4d463f;
+}
+.meta, .note {
+  max-width: 42em;
+  margin: 16px 0 0;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.note { font-size: 14px; color: #6f675e; }
+.actions { margin-top: 18px; }
+a.button {
+  display: inline-block;
+  padding: 8px 14px;
+  color: #f6f3ed;
+  background: #1c1a17;
+  font-size: 15px;
+  text-decoration: none;
+}
+a.link { margin-left: 16px; font-size: 15px; }
+nav.contents, article, nav.pager { max-width: 42em; }
+nav.contents {
+  margin: 0 auto;
+  padding: 28px 7vw 64px;
+}
+nav.contents ol { margin: 0; padding: 0; list-style: none; }
+nav.contents li { border-top: 1px solid #e3dcd2; }
+nav.contents a {
+  display: block;
+  padding: 14px 0;
+  text-decoration: none;
+}
+nav.contents .num {
+  display: block;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: #6f675e;
+}
+header.reader { position: sticky; top: 0; z-index: 2; }
+nav.chapters { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+nav.chapters a { font-size: 14px; text-decoration: none; color: #6f675e; }
+nav.chapters a[aria-current="page"] { color: #1c1a17; border-bottom: 1px solid #1c1a17; }
+.tools { margin: 12px 0 0; letter-spacing: 0; }
+main { background: #fff; }
+article { margin: 0 auto; padding: 36px 7vw 12px; }
+article h1 { font-size: 30px; margin: 0 0 0.8em; }
+article h2 { font-size: 23px; line-height: 1.45; margin: 1.6em 0 0.6em; }
+article h3 { font-size: 19px; line-height: 1.5; margin: 1.4em 0 0.5em; }
+article p { margin: 0.8em 0; }
+article a { text-underline-offset: 0.18em; }
+article strong { font-weight: 650; }
+article em { font-style: italic; }
+blockquote {
+  margin: 1.2em 0;
+  padding: 0.1em 0 0.1em 1em;
+  border-left: 2px solid #c8bfb4;
+}
+blockquote.callout {
+  padding: 0.8em 1em;
+  background: #f7f4ee;
+  border-left: 3px solid #1c1a17;
+}
+.table-scroll { overflow-x: auto; margin: 1.2em 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92em; line-height: 1.6; }
+th, td { border-bottom: 1px solid #e3dcd2; padding: 0.45em 0.7em; vertical-align: top; text-align: left; }
+th { font-weight: 600; }
+mjx-container[display="true"] { margin: 1em 0; overflow-x: auto; overflow-y: hidden; }
+.footnotes { margin-top: 3em; font-size: 0.92em; color: #3c362f; }
+.footnotes hr { border: 0; border-top: 1px solid #e3dcd2; }
+sup, sub { line-height: 0; }
+nav.toc { margin: 0 0 2em; padding: 0.8em 1em; background: #f7f4ee; font-size: 15px; line-height: 1.6; }
+nav.toc p { margin: 0 0 0.4em; color: #6f675e; }
+nav.toc ol { margin: 0; padding-left: 1.2em; }
+nav.toc .toc-h3 { margin-left: 1em; }
+nav.toc .toc-h4 { margin-left: 2em; }
+nav.pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 auto;
+  padding: 8px 7vw 64px;
+  font-size: 15px;
+}
+nav.pager a { text-decoration: none; border-bottom: 1px solid #c8bfb4; }
+code { font-family: Menlo, "Source Han Mono", monospace; font-size: 0.86em; }
+pre.source {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: "Songti SC", "Noto Serif SC", Palatino, serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+@media (max-width: 720px) {
+  body { font-size: 17px; }
+  h1, article h1 { font-size: 26px; }
+  header.reader { position: static; }
+}
