@@ -2,7 +2,9 @@
   var header = document.querySelector("header.reader");
   var toc = document.querySelector("nav.toc");
   var root = document.documentElement;
+  var english = /^en/i.test(root.lang || "");
   var narrow = window.matchMedia("(max-width: 960px)");
+  function ui(zh, en) { return english ? en : zh; }
 
   function sync() {
     var bar = header ? header.offsetHeight : 0;
@@ -31,15 +33,15 @@
     });
   }
 
-  bind(header, header && header.querySelector(".bar-toggle"), "reader-bar-collapsed", "展开导航", "收起");
-  bind(toc, toc && toc.querySelector(".toc-toggle"), "reader-toc-collapsed", "打开", "收起");
+  bind(header, header && header.querySelector(".bar-toggle"), "reader-bar-collapsed", ui("展开导航", "Show navigation"), ui("收起", "Hide"));
+  bind(toc, toc && toc.querySelector(".toc-toggle"), "reader-toc-collapsed", ui("打开", "Open"), ui("收起", "Hide"));
 
   var plates = document.querySelectorAll("figure.plate img");
   if (plates.length) {
     var lightbox = document.createElement("div");
     lightbox.className = "lightbox";
     lightbox.hidden = true;
-    lightbox.innerHTML = '<button type="button" class="lightbox-close">关闭</button><img alt=""><p></p>';
+    lightbox.innerHTML = '<button type="button" class="lightbox-close">' + ui("关闭", "Close") + '</button><img alt=""><p></p>';
     document.body.appendChild(lightbox);
     var large = lightbox.querySelector("img");
     var caption = lightbox.querySelector("p");
@@ -72,7 +74,7 @@
         });
         source.addEventListener("error", function () {
           figure.classList.add("is-error");
-          buffer.textContent = "插图未能载入";
+          buffer.textContent = ui("插图未能载入", "The figure did not load");
         });
       }
       source.tabIndex = 0;
@@ -123,13 +125,13 @@
     var close = document.createElement("button");
     close.type = "button";
     close.className = "card-close";
-    close.textContent = "关闭";
+    close.textContent = ui("关闭", "Close");
     bar.appendChild(kicker);
     bar.appendChild(close);
     var body = document.createElement("div");
     body.className = "card-body";
     if (card.wait) {
-      body.innerHTML = '<p class="card-wait">卡片载入中</p>';
+      body.innerHTML = '<p class="card-wait">' + ui("卡片载入中", "Loading") + '</p>';
     } else {
       card.fill(body);
     }
@@ -271,9 +273,9 @@
     chosen.forEach(function (id) {
       remember({
         key: "ref:" + id,
-        kicker: "文献",
+        kicker: ui("文献", "Reference"),
         wait: true,
-        fill: function (body) { body.innerHTML = '<p class="card-wait">卡片载入中</p>'; }
+        fill: function (body) { body.innerHTML = '<p class="card-wait">' + ui("卡片载入中", "Loading") + '</p>'; }
       }, false);
     });
     loadJson("cards.json").then(function (data) {
@@ -285,7 +287,7 @@
           slot.wait = false;
           slot.fill = function (body) {
             var missing = document.createElement("p");
-            missing.textContent = "这张卡片没有载入。";
+            missing.textContent = ui("这张卡片没有载入。", "This card did not load.");
             body.appendChild(missing);
           };
           return;
@@ -300,7 +302,7 @@
         if (!slot) return;
         slot.fill = function (body) {
           var missing = document.createElement("p");
-          missing.textContent = "卡片未能载入。";
+          missing.textContent = ui("卡片未能载入。", "The card did not load.");
           body.appendChild(missing);
         };
       });
@@ -316,7 +318,7 @@
         key: "gloss:" + id,
         kicker: "术语",
         wait: true,
-        fill: function (body) { body.innerHTML = '<p class="card-wait">卡片载入中</p>'; }
+        fill: function (body) { body.innerHTML = '<p class="card-wait">' + ui("卡片载入中", "Loading") + '</p>'; }
       }, false);
     });
     loadJson("glossary.json").then(function (data) {
@@ -357,7 +359,7 @@
     body.appendChild(block);
     if (entry.priors) {
       var label = document.createElement("h3");
-      label.textContent = "块内点名";
+      label.textContent = ui("块内点名", "Named in the block");
       var priors = document.createElement("p");
       priors.textContent = entry.priors;
       body.appendChild(label);
@@ -371,9 +373,9 @@
     chosen.forEach(function (id) {
       remember({
         key: "arg:" + id,
-        kicker: "论证",
+        kicker: ui("论证", "Argument"),
         wait: true,
-        fill: function (body) { body.innerHTML = '<p class="card-wait">卡片载入中</p>'; }
+        fill: function (body) { body.innerHTML = '<p class="card-wait">' + ui("卡片载入中", "Loading") + '</p>'; }
       }, false);
     });
     loadJson("arguments.json").then(function (data) {
@@ -384,7 +386,7 @@
         slot.wait = false;
         slot.fill = entry ? function (body) { fillArgument(body, entry); } : function (body) {
           var missing = document.createElement("p");
-          missing.textContent = "这条论证没有载入。";
+          missing.textContent = ui("这条论证没有载入。", "This argument did not load.");
           body.appendChild(missing);
         };
       });
@@ -400,10 +402,10 @@
     var number = (link.textContent || "").trim() || id;
     remember({
       key: "note:" + id,
-      kicker: "注释",
+      kicker: ui("注释", "Note"),
       fill: function (body) {
         var heading = document.createElement("h2");
-        heading.textContent = "注 " + number;
+        heading.textContent = ui("注 ", "Note ") + number;
         var block = document.createElement("div");
         block.innerHTML = source.innerHTML;
         block.querySelectorAll(".footnote-back").forEach(function (back) { back.remove(); });
