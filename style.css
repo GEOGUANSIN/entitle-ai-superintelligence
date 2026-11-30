@@ -43,6 +43,23 @@ h1 {
   line-height: 1.7;
 }
 .note { font-size: 14px; color: #6f675e; }
+.rights {
+  max-width: 42em;
+  margin: 0 auto;
+  padding: 12px 7vw 72px;
+}
+.rights h2 {
+  margin: 0 0 0.6em;
+  font-size: 20px;
+  font-weight: 650;
+}
+.rights p {
+  margin: 0 0 0.9em;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #3c3832;
+}
+.rights a { color: inherit; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 18px; }
 a.button,
 a.download {
