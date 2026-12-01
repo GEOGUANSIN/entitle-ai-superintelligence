@@ -428,6 +428,12 @@ body.book nav.contents a {
 }
 html[lang="en"] body.book nav.contents a { grid-template-columns: 7.2em max-content; }
 body.book nav.contents .num { letter-spacing: 0.02em; }
+body.book nav.contents .toc-extra {
+  margin: 28px 0 0;
+  text-align: center;
+  font-size: 15px;
+}
+body.book nav.contents .toc-extra a { color: #6f675e; }
 body.book .rights {
   max-width: 36em;
   margin-top: 2vh;

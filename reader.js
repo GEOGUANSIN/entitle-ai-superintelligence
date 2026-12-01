@@ -105,7 +105,9 @@
   var zTop = 40;
   function loadJson(name) {
     if (libraries[name]) return Promise.resolve(libraries[name]);
-    return fetch(new URL((english ? "./" : "../") + name, document.baseURI).href).then(function (res) {
+    var path = location.pathname;
+    var prefix = path.indexOf("/text/") !== -1 ? "../" : "./";
+    return fetch(new URL(prefix + name, document.baseURI).href).then(function (res) {
       if (!res.ok) throw new Error(name);
       return res.json();
     }).then(function (data) {
