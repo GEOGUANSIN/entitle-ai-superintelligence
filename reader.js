@@ -106,7 +106,7 @@
   function loadJson(name) {
     if (libraries[name]) return Promise.resolve(libraries[name]);
     var path = location.pathname;
-    var prefix = path.indexOf("/text/") !== -1 ? "../" : "./";
+    var prefix = path.indexOf("/en/") !== -1 ? "./" : "../";
     return fetch(new URL(prefix + name, document.baseURI).href).then(function (res) {
       if (!res.ok) throw new Error(name);
       return res.json();

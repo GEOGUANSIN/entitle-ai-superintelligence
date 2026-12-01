@@ -9,7 +9,8 @@
   if (contents && saved) {
     // Only offer destinations that actually appear in this edition's contents.
     var destination = Array.from(contents.querySelectorAll('a')).find(function (a) {
-      return a.pathname === saved.path;
+      var savedName = (saved.path || "").split("/").pop();
+      return a.pathname === saved.path || (savedName && a.pathname.split("/").pop() === savedName);
     });
     if (destination) {
       var resume = document.createElement('a');
