@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150mm" height="96.48mm" viewBox="0 0 880 566" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Figure 4.2. From Turing’s imitation game to the cooperation game: what a superhuman advantage does under different procedures</title>
+  <desc id="desc">English edition. From Turing’s imitation game to the cooperation game: what a superhuman advantage does under different procedures. Full labels are available in the adjacent text transcript.</desc>
+  <rect x="0" y="0" width="880" height="566" fill="#FFFFFF" />
+  <rect x="182" y="16" width="516" height="46" fill="#FBF5E8" stroke="#966F2C" stroke-width="1.6" rx="23" />
+  <text x="440" y="37" font-family="Arial, Helvetica, sans-serif" font-size="13.6" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">The same kind of performance beyond ordinary prior readiness</text>
+  <text x="440" y="54" font-family="Arial, Helvetica, sans-serif" font-size="10.6" font-weight="normal" font-style="normal" fill="#966F2C" text-anchor="middle">(E.g. instant complex arithmetic / unfamiliar Go move 37 / a root-cause repair across files)</text>
+  <path d="M 330,62 C 260,74 224,80 224,96" fill="none" stroke="#4E606A" stroke-width="1.7" />
+  <polygon points="224.0,96.0 220.9,89.7 224.0,91.0 227.1,89.7" fill="#4E606A" />
+  <path d="M 550,62 C 620,74 656,80 656,96" fill="none" stroke="#1B6268" stroke-width="2.0" />
+  <polygon points="656.0,96.0 652.7,89.3 656.0,90.6 659.3,89.3" fill="#1B6268" />
+  <line x1="440" y1="88" x2="440" y2="484" stroke="#CBD5D8" stroke-width="1.2" stroke-dasharray="5,4" />
+  <rect x="28" y="98" width="394" height="382" fill="#F8F9F8" stroke="#4E606A" stroke-width="1.5" rx="12" />
+  <text x="225" y="124" font-family="Arial, Helvetica, sans-serif" font-size="15.0" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Imitation game (Def. 4.3: three-party discrimination)</text>
+  <rect x="74" y="134" width="302" height="24" fill="#FFFFFF" stroke="#4E606A" stroke-width="1.1" rx="12" />
+  <text x="225" y="151" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="600" font-style="normal" fill="#4E606A" text-anchor="middle">Question: “Which respondent is human?”</text>
+  <rect x="48" y="170" width="354" height="114" fill="#FFFFFF" stroke="#CBD5D8" stroke-width="1.1" rx="8" />
+  <circle cx="98" cy="212.6" r="8.549999999999999" fill="#F8F9F8" stroke="#1C2830" stroke-width="1.6" />
+  <polygon points="82.8,239.2 85.7,226.8 93.2,223.1 102.8,223.1 110.3,226.8 113.2,239.2" fill="#F8F9F8" stroke="#1C2830" stroke-width="1.6" />
+  <text x="98" y="258" font-family="Arial, Helvetica, sans-serif" font-size="11.0" font-weight="600" font-style="normal" fill="#1C2830" text-anchor="middle">Interrogator C</text>
+  <text x="98" y="273" font-family="Arial, Helvetica, sans-serif" font-size="7.481" font-weight="normal" font-style="normal" fill="#7B8B94" text-anchor="middle">Questions and follow-ups</text>
+  <line x1="192" y1="198" x2="192" y2="278" stroke="#B24C34" stroke-width="2.8" stroke-dasharray="6,4" />
+  <rect x="152" y="174" width="80" height="20" fill="#FBF0EC" stroke="#B24C34" stroke-width="1.0" rx="10" />
+  <text x="192" y="188" font-family="Arial, Helvetica, sans-serif" font-size="7.336" font-weight="600" font-style="normal" fill="#B24C34" text-anchor="middle">Identity concealed</text>
+  <line x1="126" y1="224" x2="248" y2="206" stroke="#4E606A" stroke-width="1.3" />
+  <polygon points="248.0,206.0 243.5,209.1 244.1,206.6 242.8,204.3" fill="#4E606A" />
+  <polygon points="126.0,224.0 130.5,220.9 129.9,223.4 131.2,225.7" fill="#4E606A" />
+  <line x1="126" y1="234" x2="248" y2="254" stroke="#4E606A" stroke-width="1.3" />
+  <polygon points="248.0,254.0 242.7,255.6 244.1,253.4 243.5,250.8" fill="#4E606A" />
+  <polygon points="126.0,234.0 131.3,232.4 129.9,234.6 130.5,237.2" fill="#4E606A" />
+  <text x="154" y="212" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">Text only</text>
+  <rect x="271.7" y="191.7" width="24.599999999999998" height="21.32" fill="#F8F9F8" stroke="#4E606A" stroke-width="1.6" rx="4.1" />
+  <circle cx="279.08" cy="200.72" r="1.804" fill="#4E606A" />
+  <circle cx="288.92" cy="200.72" r="1.804" fill="#4E606A" />
+  <line x1="278.26" y1="207.28" x2="289.74" y2="207.28" stroke="#4E606A" stroke-width="1.4" />
+  <line x1="284" y1="186.78" x2="284" y2="191.7" stroke="#4E606A" stroke-width="1.5" />
+  <circle cx="284" cy="185.55" r="1.64" fill="#966F2C" />
+  <text x="346" y="208" font-family="Arial, Helvetica, sans-serif" font-size="6.802" font-weight="600" font-style="normal" fill="#4E606A" text-anchor="middle">Machine A (imitates a human)</text>
+  <circle cx="284" cy="244.64" r="7.0200000000000005" fill="#F8F9F8" stroke="#4E606A" stroke-width="1.6" />
+  <polygon points="271.5,266.5 273.9,256.3 280.1,253.2 287.9,253.2 294.1,256.3 296.5,266.5" fill="#F8F9F8" stroke="#4E606A" stroke-width="1.6" />
+  <text x="346" y="258" font-family="Arial, Helvetica, sans-serif" font-size="7.196" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">Human B (helps identification)</text>
+  <rect x="48" y="298" width="354" height="116" fill="#FBF0EC" stroke="#D8917E" stroke-width="1.3" rx="8" />
+  <text x="225" y="321" font-family="Arial, Helvetica, sans-serif" font-size="12.4" font-weight="bold" font-style="normal" fill="#B24C34" text-anchor="middle">Superhuman performance can reveal the machine!</text>
+  <text x="225" y="345" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="normal" font-style="normal" fill="#1C2830" text-anchor="middle">• Arithmetic too fast and accurate immediately exposes its identity</text>
+  <text x="225" y="367" font-family="Arial, Helvetica, sans-serif" font-size="9.41" font-weight="600" font-style="normal" fill="#B24C34" text-anchor="middle">• Turing (1950, p. 448): the machine may deliberately make arithmetic errors</text>
+  <text x="225" y="392" font-family="Arial, Helvetica, sans-serif" font-size="10.013" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">• The protocol bars live demonstration and scores being mistaken for human</text>
+  <text x="225" y="438" font-family="Arial, Helvetica, sans-serif" font-size="11.4" font-weight="600" font-style="normal" fill="#1C2830" text-anchor="middle">Limit: recognized as a machine ≠ unintelligent;</text>
+  <text x="225" y="458" font-family="Arial, Helvetica, sans-serif" font-size="11.0" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">human-like disguise ≠ reliable understanding and guidance</text>
+  <rect x="458" y="98" width="394" height="382" fill="#ECF5F5" stroke="#1B6268" stroke-width="1.8" rx="12" opacity="0.45" />
+  <rect x="458" y="98" width="394" height="382" fill="none" stroke="#1B6268" stroke-width="1.8" rx="12" />
+  <text x="655" y="124" font-family="Arial, Helvetica, sans-serif" font-size="13.97" font-weight="bold" font-style="normal" fill="#12464B" text-anchor="middle">Cooperation game (Def. 4.4: contribution in shared work)</text>
+  <rect x="486" y="134" width="338" height="24" fill="#FFFFFF" stroke="#1B6268" stroke-width="1.2" rx="12" />
+  <text x="655" y="151" font-family="Arial, Helvetica, sans-serif" font-size="9.347" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">Question: “How does the contribution appropriately advance the work?”</text>
+  <rect x="478" y="170" width="354" height="102" fill="#FFFFFF" stroke="#3F878D" stroke-width="1.2" rx="8" />
+  <circle cx="526" cy="206.96" r="8.280000000000001" fill="#ECF5F5" stroke="#1C2830" stroke-width="1.6" />
+  <polygon points="511.3,232.7 514.0,220.8 521.4,217.1 530.6,217.1 538.0,220.8 540.7,232.7" fill="#ECF5F5" stroke="#1C2830" stroke-width="1.6" />
+  <text x="526" y="252" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" font-style="normal" fill="#1C2830" text-anchor="middle">Cooperator</text>
+  <text x="526" y="266" font-family="Arial, Helvetica, sans-serif" font-size="7.536" font-weight="normal" font-style="normal" fill="#12464B" text-anchor="middle">Self-image as reference</text>
+  <rect x="596" y="186" width="118" height="56" fill="#FBF5E8" stroke="#966F2C" stroke-width="1.3" rx="6" />
+  <text x="655" y="209" font-family="Arial, Helvetica, sans-serif" font-size="10.029" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Concrete shared task</text>
+  <text x="655" y="227" font-family="Arial, Helvetica, sans-serif" font-size="8.697" font-weight="normal" font-style="normal" fill="#966F2C" text-anchor="middle">Code repair / game review</text>
+  <line x1="552" y1="214" x2="594" y2="214" stroke="#1B6268" stroke-width="1.6" />
+  <polygon points="594.0,214.0 589.1,216.4 590.0,214.0 589.1,211.6" fill="#1B6268" />
+  <polygon points="552.0,214.0 556.9,211.6 556.0,214.0 556.9,216.4" fill="#1B6268" />
+  <line x1="716" y1="214" x2="756" y2="214" stroke="#966F2C" stroke-width="1.6" />
+  <polygon points="756.0,214.0 751.1,216.4 752.0,214.0 751.1,211.6" fill="#966F2C" />
+  <polygon points="716.0,214.0 720.9,211.6 720.0,214.0 720.9,216.4" fill="#966F2C" />
+  <rect x="770.8" y="200.8" width="26.4" height="22.88" fill="#FFFFFF" stroke="#12464B" stroke-width="1.6" rx="4.4" />
+  <circle cx="778.72" cy="210.48" r="1.9360000000000002" fill="#12464B" />
+  <circle cx="789.28" cy="210.48" r="1.9360000000000002" fill="#12464B" />
+  <line x1="777.84" y1="217.52" x2="790.16" y2="217.52" stroke="#12464B" stroke-width="1.4" />
+  <line x1="784" y1="195.52" x2="784" y2="200.8" stroke="#12464B" stroke-width="1.5" />
+  <circle cx="784" cy="194.2" r="1.76" fill="#966F2C" />
+  <text x="784" y="250" font-family="Arial, Helvetica, sans-serif" font-size="6.727" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">Candidate system / other</text>
+  <text x="784" y="265" font-family="Arial, Helvetica, sans-serif" font-size="6.631" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">Identity need not be hidden</text>
+  <rect x="478" y="282" width="354" height="28" fill="#FFFFFF" stroke="#3F878D" stroke-width="1.1" rx="6" />
+  <text x="490" y="300" font-family="Arial, Helvetica, sans-serif" font-size="8.387" font-weight="600" font-style="normal" fill="#12464B" text-anchor="start">1  What does it take on?</text>
+  <text x="592" y="300" font-family="Arial, Helvetica, sans-serif" font-size="7.273" font-weight="normal" font-style="normal" fill="#1C2830" text-anchor="start">Which transformations in my reflection (routine steps or improvements)?</text>
+  <rect x="478" y="316" width="354" height="28" fill="#FFFFFF" stroke="#3F878D" stroke-width="1.1" rx="6" />
+  <text x="490" y="334" font-family="Arial, Helvetica, sans-serif" font-size="7.512" font-weight="600" font-style="normal" fill="#12464B" text-anchor="start">2  What direction appears?</text>
+  <text x="592" y="334" font-family="Arial, Helvetica, sans-serif" font-size="7.461" font-weight="normal" font-style="normal" fill="#1C2830" text-anchor="start">Where do the other's expectation and will depart from prior readiness?</text>
+  <rect x="478" y="350" width="354" height="28" fill="#FFFFFF" stroke="#3F878D" stroke-width="1.1" rx="6" />
+  <text x="490" y="368" font-family="Arial, Helvetica, sans-serif" font-size="6.749" font-weight="600" font-style="normal" fill="#12464B" text-anchor="start">3  How do I follow and select?</text>
+  <text x="592" y="368" font-family="Arial, Helvetica, sans-serif" font-size="8.089" font-weight="normal" font-style="normal" fill="#1C2830" text-anchor="start">Where do I enter secondary resonance, review, adjust, or reject?</text>
+  <rect x="478" y="384" width="354" height="28" fill="#FFFFFF" stroke="#966F2C" stroke-width="1.1" rx="6" />
+  <text x="490" y="402" font-family="Arial, Helvetica, sans-serif" font-size="9.044" font-weight="600" font-style="normal" fill="#966F2C" text-anchor="start">4  Comparative basis?</text>
+  <text x="592" y="402" font-family="Arial, Helvetica, sans-serif" font-size="7.099" font-weight="normal" font-style="normal" fill="#1C2830" text-anchor="start">What apt possibilities exceed prior readiness, within what evidence limits?</text>
+  <text x="655" y="438" font-family="Arial, Helvetica, sans-serif" font-size="8.157" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">Superhuman advantage need not be disguised: it grounds an originating-intelligence impression;</text>
+  <text x="655" y="458" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">after endorsement and six-item checks, it enters communal support (§4.6–4.7)</text>
+  <rect x="28" y="496" width="824" height="54" fill="#F8F9F8" stroke="#CBD5D8" stroke-width="1.2" rx="8" />
+  <text x="440" y="518" font-family="Arial, Helvetica, sans-serif" font-size="11.2" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Retain Turing's method: judge in answerable interaction, without first proving another's inner consciousness.</text>
+  <text x="440" y="538" font-family="Arial, Helvetica, sans-serif" font-size="10.6" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">Shift assessment from identity discrimination to work contribution (closer to SWE-bench repairs and Copilot Arena editing preferences).</text>
+</svg>

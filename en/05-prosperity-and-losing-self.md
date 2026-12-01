@@ -133,7 +133,7 @@ The connections among these possessions enable Lin to understand situations, jud
 >
 > ***Self-identity*** is the continuing practical organization of a person's bodily, material, cognitive, affective, normative, and relational *possessions*. Particular activities bring selected possessions into reflection as media of a self-image, helping constitute what the person expects and is ready to do. Their organization can persist through change, contain partial conflicts, and include capacities not currently exercised. It is neither an image continuously present to consciousness nor a fixed inventory of skills.
 
-*Self* here means the person who continues living across activities, holding and using these possessions; *self-identity* explains how they are organized so that she understands, acts, and cooperates in particular ways. In assembling a cabinet, manual proficiency, standards of strength, and understanding a colleague's next step jointly guide Lin's actions. She experiences available judgments and adjustments as her possibilities; colleagues recognize and seek her help through her participation. This organization continues across activities and changes with learning and cooperation, giving concrete expression to who she has become and how she can continue living. The Chinese terminology also warrants explanation. Handian defines 身份 as a person's social position or qualification and gives recognition of shared group membership or characteristics as one sense of 认同 (Handian, n.d.a, n.d.b). Mother, neighbor, and carpenter are readily understood as social positions. The Chinese manuscript's 身份 (*self-identity*) names the whole these aspects constitute, including content formed and developed through self-identification. Others' recognition of Lin and her understanding of herself both concern her abilities, experiences, and relationships.
+*Self* here means the person who continues living across activities, holding and using these possessions; *self-identity* explains how they are organized so that she understands, acts, and cooperates in particular ways. In assembling a cabinet, manual proficiency, standards of strength, and understanding a colleague's next step jointly guide Lin's actions. She experiences available judgments and adjustments as her possibilities; colleagues recognize and seek her help through her participation. This organization continues across activities and changes with learning and cooperation, giving concrete expression to who she has become and how she can continue living. The Chinese terminology also warrants explanation. Handian defines 身份 (self-identity) as a person's social position or qualification and gives recognition of shared group membership or characteristics as one sense of 认同 (Handian, n.d.a, n.d.b). Mother, neighbor, and carpenter are readily understood as social positions. The Chinese manuscript's 身份 (*self-identity*) names the whole these aspects constitute, including content formed and developed through self-identification. Others' recognition of Lin and her understanding of herself both concern her abilities, experiences, and relationships.
 
 Ordinarily, maintaining self-identity thus maintains the basis for further experience. Intelligent work requires suitable constituents as *possessive input*: knowledge, bodily proficiency, standards of judgment, and relational understanding enter reflection, enabling appropriate expectations and adjustments. A carpenter judging a joint's strength relies on material understanding, manual discrimination, and practiced tool use. A teacher adapting an explanation relies on subject knowledge, expressive ability, and understanding students' existing grasp. A household caregiver arranging meals and routines relies on cooking and care experience, knowledge of family health and habits, and trust formed through shared life. These inputs come from established and currently available constituents of each identity. Viewed as factors of production, the abilities, resources, and relationships available for work constitute a worker's basic *capital*: they enable understanding tasks, judging, and acting. Smith includes tools, machines, and useful abilities acquired through education and apprenticeship in fixed capital, noting their contribution to productivity (Smith, 1776/1904, II.i). We ask further how these resources enter reflection as accessible, dependable possessions and form particular expectations and action readiness. Holding includes sharing and use, without requiring legal ownership of all productive means. Caring for bodies, maintaining tools and premises, learning, practicing, and sustaining cooperation maintain both self-identity and the material supports and practical readiness for these intelligent activities. Section 5.4 examines the premises of this ordinary connection and how it may break down.
 
@@ -224,7 +224,7 @@ Together these concepts outline how people use intelligence to reflect on and or
 
 
 <figure class="plate" id="fig-5.1">
-<img src="../figures/fig-5.1.png" width="2300" height="1715" alt="Figure 5.1. Experience and introspection in a continuing life: self-identity, qualities of experience, and arrangements of living">
+<img src="../figures/en/fig-5.1.svg" width="2300" height="1715" alt="Figure 5.1. Experience and introspection in a continuing life: self-identity, qualities of experience, and arrangements of living">
 <figcaption><span class="fignum">Figure 5.1</span> Experience and introspection in a continuing life: self-identity, qualities of experience, and arrangements of living</figcaption>
 </figure>
 
@@ -356,7 +356,7 @@ The feedback shows how evaluations shape selected experiences and how those choi
 
 
 <figure class="plate" id="fig-5.2">
-<img src="../figures/fig-5.2.png" width="2300" height="2095" alt="Figure 5.2. The positive and negative arguments under consumerist prosperity, and the collapsing cycle of life">
+<img src="../figures/en/fig-5.2.svg" width="2300" height="2095" alt="Figure 5.2. The positive and negative arguments under consumerist prosperity, and the collapsing cycle of life">
 <figcaption><span class="fignum">Figure 5.2</span> The positive and negative arguments under consumerist prosperity, and the collapsing cycle of life</figcaption>
 </figure>
 
@@ -544,7 +544,7 @@ The harm of losing-self therefore directly concerns deployers' interests too. In
 
 
 <figure class="plate" id="fig-5.3">
-<img src="../figures/fig-5.3.png" width="2300" height="1910" alt="Figure 5.3. Changed participation, the harm of losing-self, and social identity inflation">
+<img src="../figures/en/fig-5.3.svg" width="2300" height="1910" alt="Figure 5.3. Changed participation, the harm of losing-self, and social identity inflation">
 <figcaption><span class="fignum">Figure 5.3</span> Changed participation, the harm of losing-self, and social identity inflation</figcaption>
 </figure>
 

@@ -66,7 +66,7 @@
         figure.classList.add("is-loading");
         var buffer = document.createElement("p");
         buffer.className = "figure-buffer";
-        buffer.textContent = "插图加载中";
+        buffer.textContent = ui("插图加载中", "Loading figure");
         source.after(buffer);
         source.addEventListener("load", function () {
           figure.classList.remove("is-loading");
@@ -79,7 +79,7 @@
       }
       source.tabIndex = 0;
       source.setAttribute("role", "button");
-      source.title = "点击放大";
+      source.title = ui("点击放大", "Click to enlarge");
       source.addEventListener("click", function () { openPlate(source); });
       source.addEventListener("keydown", function (event) {
         if (event.key === "Enter" || event.key === " ") {
@@ -98,14 +98,14 @@
   }
   var dock = document.createElement("div");
   dock.className = "card-dock";
-  dock.setAttribute("aria-label", "打开的卡片");
+  dock.setAttribute("aria-label", ui("打开的卡片", "Open cards"));
   document.body.appendChild(dock);
   var openCards = [];
   var libraries = {};
   var zTop = 40;
   function loadJson(name) {
     if (libraries[name]) return Promise.resolve(libraries[name]);
-    return fetch(new URL("../" + name, document.baseURI).href).then(function (res) {
+    return fetch(new URL((english ? "./" : "../") + name, document.baseURI).href).then(function (res) {
       if (!res.ok) throw new Error(name);
       return res.json();
     }).then(function (data) {
@@ -196,7 +196,9 @@
       document.addEventListener("pointerup", end);
     });
   }
+  var cardMathQueue = Promise.resolve();
   function renderDock() {
+    if (window.MathJax && window.MathJax.typesetClear) window.MathJax.typesetClear([dock]);
     dock.replaceChildren();
     var items = openCards.map(function (card) {
       var item = pane(card);
@@ -205,6 +207,15 @@
       return item;
     });
     layoutCards(items);
+    if (window.MathJax && window.MathJax.startup) {
+      cardMathQueue = cardMathQueue.then(function () {
+        return window.MathJax.startup.promise;
+      }).then(function () {
+        if (window.MathJax.typesetPromise) return window.MathJax.typesetPromise([dock]);
+      }).then(function () {
+        layoutCards(Array.from(dock.querySelectorAll(".card-pane")));
+      }).catch(function () {});
+    }
   }
   function remember(card, asSet) {
     if (asSet) openCards = [];
@@ -245,14 +256,15 @@
       body.appendChild(en);
     }
     var label = document.createElement("h3");
-    label.textContent = "释义";
+    label.textContent = ui("释义", "Definition");
     var definition = document.createElement("p");
-    definition.textContent = entry.definition;
+    if (entry.definitionHtml) { definition = document.createElement("div"); definition.innerHTML = entry.definitionHtml; }
+    else { definition.textContent = entry.definition; }
     body.appendChild(label);
     body.appendChild(definition);
     if (entry.note) {
       var noteLabel = document.createElement("h3");
-      noteLabel.textContent = "辨析";
+      noteLabel.textContent = ui("辨析", "Distinctions");
       var note = document.createElement("p");
       note.textContent = entry.note;
       body.appendChild(noteLabel);
@@ -261,10 +273,16 @@
     var place = document.createElement("p");
     place.className = "card-meta";
     var bits = [];
-    if (entry.definitionNo) bits.push("定义 " + entry.definitionNo);
-    if (entry.chapter) bits.push("第" + entry.chapter + "章");
+    if (entry.definitionNo) bits.push(ui("定义 ", "Definition ") + entry.definitionNo);
+    if (entry.chapter) bits.push(english ? "Chapter " + entry.chapter : "第" + entry.chapter + "章");
     place.textContent = bits.join(" · ");
     if (place.textContent) body.appendChild(place);
+    if (entry.source) {
+      var sourceLink = document.createElement("a");
+      sourceLink.href = entry.source;
+      sourceLink.textContent = ui("在正文中阅读", "Read in the chapter");
+      body.appendChild(sourceLink);
+    }
   }
   function openReferences(ids, asSet) {
     var chosen = ids.filter(Boolean).slice(0, 3);
@@ -300,6 +318,7 @@
       chosen.forEach(function (id) {
         var slot = openCards.find(function (item) { return item.key === "ref:" + id; });
         if (!slot) return;
+        slot.wait = false;
         slot.fill = function (body) {
           var missing = document.createElement("p");
           missing.textContent = ui("卡片未能载入。", "The card did not load.");
@@ -316,7 +335,7 @@
     chosen.forEach(function (id) {
       remember({
         key: "gloss:" + id,
-        kicker: "术语",
+        kicker: ui("术语", "Glossary"),
         wait: true,
         fill: function (body) { body.innerHTML = '<p class="card-wait">' + ui("卡片载入中", "Loading") + '</p>'; }
       }, false);
@@ -329,12 +348,22 @@
         slot.wait = false;
         slot.fill = entry ? function (body) { fillGlossary(body, entry); } : function (body) {
           var missing = document.createElement("p");
-          missing.textContent = "这条术语没有载入。";
+          missing.textContent = ui("这条术语没有载入。", "This glossary entry did not load.");
           body.appendChild(missing);
         };
       });
       renderDock();
     }).catch(function () {
+      chosen.forEach(function (id) {
+        var slot = openCards.find(function (item) { return item.key === "gloss:" + id; });
+        if (!slot) return;
+        slot.wait = false;
+        slot.fill = function (body) {
+          var message = document.createElement("p");
+          message.textContent = ui("卡片未能载入，请关闭后重试。", "The card could not load. Close it and try again.");
+          body.appendChild(message);
+        };
+      });
       renderDock();
     });
   }
@@ -392,6 +421,16 @@
       });
       renderDock();
     }).catch(function () {
+      chosen.forEach(function (id) {
+        var slot = openCards.find(function (item) { return item.key === "arg:" + id; });
+        if (!slot) return;
+        slot.wait = false;
+        slot.fill = function (body) {
+          var message = document.createElement("p");
+          message.textContent = ui("卡片未能载入，请关闭后重试。", "The card could not load. Close it and try again.");
+          body.appendChild(message);
+        };
+      });
       renderDock();
     });
   }

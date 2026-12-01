@@ -24,7 +24,7 @@ These questions return us to the central question of this dissertation: if we ca
 
 
 <figure class="plate" id="fig-1.1">
-<img src="../figures/fig-1.1.png" width="2400" height="1440" alt="Figure 1.1. From “artificial” to “super”: a mismatch in the dimensions of naming, and the two faces of the coin">
+<img src="../figures/en/fig-1.1.svg" width="2400" height="1440" alt="Figure 1.1. From “artificial” to “super”: a mismatch in the dimensions of naming, and the two faces of the coin">
 <figcaption><span class="fignum">Figure 1.1</span> From “artificial” to “super”: a mismatch in the dimensions of naming, and the two faces of the coin</figcaption>
 </figure>
 
@@ -76,7 +76,7 @@ The disagreement about intelligence concerns both how intelligence is understood
 
 
 <figure class="plate" id="fig-1.2">
-<img src="../figures/fig-1.2.png" width="2350" height="1555" alt="Figure 1.2. What is called intelligence: four observational facets and the bridge from attribution to a title">
+<img src="../figures/en/fig-1.2.svg" width="2350" height="1555" alt="Figure 1.2. What is called intelligence: four observational facets and the bridge from attribution to a title">
 <figcaption><span class="fignum">Figure 1.2</span> What is called intelligence: four observational facets and the bridge from attribution to a title</figcaption>
 </figure>
 
@@ -112,7 +112,7 @@ These questions are hard to answer fully in a single inquiry. The experience of 
 
 
 <figure class="plate" id="fig-1.3">
-<img src="../figures/fig-1.3.png" width="2350" height="1565" alt="Figure 1.3. The field of questions under the optimistic assumption, and the path through experience, title, concession, and one’s own situation">
+<img src="../figures/en/fig-1.3.svg" width="2350" height="1565" alt="Figure 1.3. The field of questions under the optimistic assumption, and the path through experience, title, concession, and one’s own situation">
 <figcaption><span class="fignum">Figure 1.3</span> The field of questions under the optimistic assumption, and the path through experience, title, concession, and one’s own situation</figcaption>
 </figure>
 

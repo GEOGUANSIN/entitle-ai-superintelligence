@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150mm" height="108.26mm" viewBox="0 0 920 664" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Figure 4.1. A relational definition of intelligence: two bridges, tests by counterexample, and a division of research</title>
+  <desc id="desc">English edition. A relational definition of intelligence: two bridges, tests by counterexample, and a division of research. Full labels are available in the adjacent text transcript.</desc>
+  <rect x="0" y="0" width="920" height="664" fill="#FFFFFF" />
+  <path d="M 116,84 C 240,16 666,16 790,84" fill="none" stroke="#1B6268" stroke-width="2.0" />
+  <polygon points="790.0,84.0 782.0,83.7 784.9,81.2 785.4,77.4" fill="#1B6268" />
+  <polygon points="116.0,84.0 120.6,77.4 121.1,81.2 124.0,83.7" fill="#1B6268" />
+  <rect x="182" y="16" width="542" height="30" fill="#ECF5F5" stroke="#1B6268" stroke-width="1.4" rx="15" />
+  <text x="453" y="36" font-family="Arial, Helvetica, sans-serif" font-size="9.415" font-weight="bold" font-style="normal" fill="#12464B" text-anchor="middle">Two bridges (fixed community and domain): having intelligence ⟺ meeting verifiable community-induction conditions</text>
+  <rect x="20" y="84" width="192" height="114" fill="#FFFFFF" stroke="#1C2830" stroke-width="1.8" rx="10" />
+  <text x="116" y="110" font-family="Arial, Helvetica, sans-serif" font-size="13.65" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">The bearer has intelligence</text>
+  <text x="116" y="129" font-family="Arial, Helvetica, sans-serif" font-size="6.597" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">Within a specified community and domain of shared practice</text>
+  <line x1="34" y1="140" x2="198" y2="140" stroke="#CBD5D8" stroke-width="1.0" />
+  <rect x="32" y="148" width="168" height="40" fill="#FBF5E8" stroke="#D2B882" stroke-width="1.0" rx="6" />
+  <text x="116" y="164" font-family="Arial, Helvetica, sans-serif" font-size="8.356" font-weight="600" font-style="normal" fill="#966F2C" text-anchor="middle">+ Artificial origin (human-made ≠ fake)</text>
+  <text x="116" y="181" font-family="Arial, Helvetica, sans-serif" font-size="7.805" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">⟹ Definition 4.2: artificial intelligence (AI)</text>
+  <line x1="214" y1="141" x2="306" y2="141" stroke="#12464B" stroke-width="2.5" />
+  <polygon points="306.0,141.0 298.8,144.6 300.2,141.0 298.8,137.4" fill="#12464B" />
+  <polygon points="214.0,141.0 221.2,137.4 219.8,141.0 221.2,144.6" fill="#12464B" />
+  <rect x="218" y="104" width="84" height="22" fill="#ECF5F5" stroke="#1B6268" stroke-width="1.2" rx="11" />
+  <text x="260" y="119" font-family="Arial, Helvetica, sans-serif" font-size="6.36" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">Bridge 1 · Definition 4.1</text>
+  <text x="260" y="160" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="600" font-style="normal" fill="#1C2830" text-anchor="middle">Relational</text>
+  <text x="260" y="175" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" font-style="normal" fill="#12464B" text-anchor="middle">definition (⇔)</text>
+  <rect x="308" y="80" width="224" height="122" fill="#ECF5F5" stroke="#1B6268" stroke-width="2.0" rx="10" />
+  <text x="420" y="107" font-family="Arial, Helvetica, sans-serif" font-size="10.915" font-weight="bold" font-style="normal" fill="#12464B" text-anchor="middle">Grounded intelligence-attribution status</text>
+  <text x="420" y="128" font-family="Arial, Helvetica, sans-serif" font-size="6.229" font-weight="600" font-style="normal" fill="#1C2830" text-anchor="middle">A reliable source of understanding and guidance through contribution</text>
+  <line x1="326" y1="140" x2="514" y2="140" stroke="#3F878D" stroke-width="1.0" />
+  <rect x="322" y="148" width="196" height="42" fill="#FFFFFF" stroke="#D8917E" stroke-width="1.1" rx="6" />
+  <text x="420" y="165" font-family="Arial, Helvetica, sans-serif" font-size="8.059" font-weight="600" font-style="normal" fill="#B24C34" text-anchor="middle">Distinct from having been granted a title in fact</text>
+  <text x="420" y="182" font-family="Arial, Helvetica, sans-serif" font-size="8.729" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">(Excludes hype, misattribution, and false titles)</text>
+  <rect x="547" y="94" width="118" height="20" fill="#ECF5F5" stroke="#1B6268" stroke-width="1.1" rx="10" />
+  <text x="606" y="108" font-family="Arial, Helvetica, sans-serif" font-size="6.602" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">Chapter 3: necessary conditions</text>
+  <line x1="534" y1="125" x2="678" y2="125" stroke="#1B6268" stroke-width="2.1" />
+  <polygon points="678.0,125.0 671.3,128.3 672.6,125.0 671.3,121.7" fill="#1B6268" />
+  <line x1="678" y1="153" x2="534" y2="153" stroke="#966F2C" stroke-width="2.2" />
+  <polygon points="534.0,153.0 540.7,149.7 539.4,153.0 540.7,156.3" fill="#966F2C" />
+  <rect x="541" y="163" width="130" height="22" fill="#FBF5E8" stroke="#966F2C" stroke-width="1.2" rx="11" />
+  <text x="606" y="178" font-family="Arial, Helvetica, sans-serif" font-size="7.598" font-weight="600" font-style="normal" fill="#966F2C" text-anchor="middle">Bridge 2: defeasible sufficiency</text>
+  <rect x="680" y="84" width="220" height="114" fill="#FFFFFF" stroke="#966F2C" stroke-width="1.8" rx="10" />
+  <text x="790" y="110" font-family="Arial, Helvetica, sans-serif" font-size="13.023" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Community-induction conditions</text>
+  <text x="790" y="132" font-family="Arial, Helvetica, sans-serif" font-size="9.753" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">• Clear bearer / version; retain counterevidence</text>
+  <text x="790" y="152" font-family="Arial, Helvetica, sans-serif" font-size="8.828" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">• Qualified testimony + six same-account checks</text>
+  <text x="790" y="172" font-family="Arial, Helvetica, sans-serif" font-size="9.1" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">• Independent weights; prior positive threshold met</text>
+  <text x="790" y="189" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="normal" font-style="normal" fill="#7B8B94" text-anchor="middle">(Building on Arguments 3.1 and 3.2)</text>
+  <line x1="20" y1="216" x2="900" y2="216" stroke="#CBD5D8" stroke-width="1.2" />
+  <text x="460" y="238" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Counterexample testing: revise Bridge 2's conditions or challenge Bridge 1's relational definition (§4.2, §4.9)</text>
+  <rect x="20" y="250" width="432" height="138" fill="#FBF5E8" stroke="#D2B882" stroke-width="1.4" rx="9" />
+  <rect x="34" y="260" width="78" height="20" fill="#FFFFFF" stroke="#966F2C" stroke-width="1.1" rx="10" />
+  <text x="73" y="274" font-family="Arial, Helvetica, sans-serif" font-size="7.803" font-weight="600" font-style="normal" fill="#966F2C" text-anchor="middle">Against Bridge 2</text>
+  <text x="120" y="275" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="start">Test 1: all conditions met, but attribution still ungrounded</text>
+  <text x="36" y="299" font-family="Arial, Helvetica, sans-serif" font-size="9.672" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="start">1  First check for leakage, miscredited work, or faulty weights (conditions were not actually met)</text>
+  <text x="36" y="319" font-family="Arial, Helvetica, sans-serif" font-size="8.016" font-weight="600" font-style="normal" fill="#1C2830" text-anchor="start">2  If conditions really are insufficient, add independently justified ones and retest necessity and sufficiency</text>
+  <rect x="34" y="334" width="404" height="42" fill="#FFFFFF" stroke="#966F2C" stroke-width="1.0" rx="6" />
+  <text x="236" y="351" font-family="Arial, Helvetica, sans-serif" font-size="9.9" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">Effect: revise the concrete conditions for grounded status,</text>
+  <text x="236" y="368" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">without rejecting the relational equivalence between intelligence and grounded attribution</text>
+  <rect x="468" y="250" width="432" height="138" fill="#FBF0EC" stroke="#D8917E" stroke-width="1.4" rx="9" />
+  <rect x="482" y="260" width="78" height="20" fill="#FFFFFF" stroke="#B24C34" stroke-width="1.1" rx="10" />
+  <text x="521" y="274" font-family="Arial, Helvetica, sans-serif" font-size="7.803" font-weight="600" font-style="normal" fill="#B24C34" text-anchor="middle">Against Bridge 1</text>
+  <text x="568" y="275" font-family="Arial, Helvetica, sans-serif" font-size="11.127" font-weight="bold" font-style="normal" fill="#B24C34" text-anchor="start">Test 2: challenge the relational definition or its scope directly</text>
+  <text x="484" y="299" font-family="Arial, Helvetica, sans-serif" font-size="7.884" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="start">1  Inner-understanding objection (e.g. Chinese Room): no intelligence without consciousness or intrinsic intentionality</text>
+  <text x="484" y="319" font-family="Arial, Helvetica, sans-serif" font-size="7.751" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="start">2  Contact / expression limits: systems never encountered by a community; animals only observed, without cooperation</text>
+  <rect x="482" y="334" width="404" height="42" fill="#FFFFFF" stroke="#D8917E" stroke-width="1.0" rx="6" />
+  <text x="684" y="351" font-family="Arial, Helvetica, sans-serif" font-size="8.883" font-weight="600" font-style="normal" fill="#B24C34" text-anchor="middle">Treat these as substantive rival definitions, not objections to evade through stricter checks;</text>
+  <text x="684" y="368" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">mark the present scope as shared practice (no counterfactual-contact extension yet)</text>
+  <line x1="20" y1="402" x2="900" y2="402" stroke="#CBD5D8" stroke-width="1.2" />
+  <text x="460" y="424" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Comparison with two traditional approaches and their complementary roles (§§4.4–4.5, §4.9; Tables 4.1–4.2)</text>
+  <rect x="20" y="438" width="432" height="212" fill="#F8F9F8" stroke="#4E606A" stroke-width="1.3" rx="9" />
+  <text x="236" y="461" font-family="Arial, Helvetica, sans-serif" font-size="12.353" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Material approaches: intelligence defined by capacities or organization</text>
+  <text x="236" y="480" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" font-style="normal" fill="#7B8B94" text-anchor="middle">g · compression / prediction / search · symbols / networks · intentionality · embodied action</text>
+  <line x1="38" y1="491" x2="434" y2="491" stroke="#CBD5D8" stroke-width="1.0" />
+  <rect x="36" y="500" width="118" height="20" fill="#FBF0EC" stroke="#D8917E" stroke-width="1.0" rx="4" />
+  <text x="95" y="514" font-family="Arial, Helvetica, sans-serif" font-size="9.3" font-weight="600" font-style="normal" fill="#B24C34" text-anchor="middle">Definitional burdens</text>
+  <text x="36" y="536" font-family="Arial, Helvetica, sans-serif" font-size="9.268" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="start">1  Unity: why must humans and heterogeneous artificial systems share one underlying constitution?</text>
+  <text x="36" y="556" font-family="Arial, Helvetica, sans-serif" font-size="9.062" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="start">2  Sufficiency: why is membership in an architecture (e.g. a network with scrambled weights) enough?</text>
+  <rect x="34" y="572" width="404" height="66" fill="#ECF5F5" stroke="#1B6268" stroke-width="1.3" rx="7" />
+  <text x="236" y="592" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="bold" font-style="normal" fill="#12464B" text-anchor="middle">Role here: explain mechanisms and verify sources of contribution</text>
+  <text x="236" y="611" font-family="Arial, Helvetica, sans-serif" font-size="9.9" font-weight="normal" font-style="normal" fill="#1C2830" text-anchor="middle">Explain how contributions arise, remain stable, or fail;</text>
+  <text x="236" y="628" font-family="Arial, Helvetica, sans-serif" font-size="9.357" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">supply mechanisms for source checks (e.g. expose lookup tables or hidden human operators)</text>
+  <rect x="468" y="438" width="432" height="212" fill="#F8F9F8" stroke="#4E606A" stroke-width="1.3" rx="9" />
+  <text x="684" y="461" font-family="Arial, Helvetica, sans-serif" font-size="12.172" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Instrumental approaches: intelligence defined by performance achieved</text>
+  <text x="684" y="480" font-family="Arial, Helvetica, sans-serif" font-size="9.571" font-weight="normal" font-style="normal" fill="#7B8B94" text-anchor="middle">Cognitive tests · bounded optimality · weighted environments · learning efficiency · economic work</text>
+  <line x1="486" y1="491" x2="882" y2="491" stroke="#CBD5D8" stroke-width="1.0" />
+  <rect x="484" y="500" width="118" height="20" fill="#FBF0EC" stroke="#D8917E" stroke-width="1.0" rx="4" />
+  <text x="543" y="514" font-family="Arial, Helvetica, sans-serif" font-size="9.3" font-weight="600" font-style="normal" fill="#B24C34" text-anchor="middle">Definitional burdens</text>
+  <text x="484" y="536" font-family="Arial, Helvetica, sans-serif" font-size="9.129" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="start">1  Measurement anchoring: without practice-based status, why these tasks, weights, and thresholds?</text>
+  <text x="484" y="556" font-family="Arial, Helvetica, sans-serif" font-size="9.88" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="start">2  Metric divergence: high scores or output may reflect leakage, reward gaming, or fixed rules</text>
+  <rect x="482" y="572" width="404" height="66" fill="#ECF5F5" stroke="#1B6268" stroke-width="1.3" rx="7" />
+  <text x="684" y="592" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="bold" font-style="normal" fill="#12464B" text-anchor="middle">Role here: operational calibration anchored in attribution status</text>
+  <text x="684" y="611" font-family="Arial, Helvetica, sans-serif" font-size="9.221" font-weight="normal" font-style="normal" fill="#1C2830" text-anchor="middle">Design tasks and preference tests around actual cooperation (e.g. SWE-bench, Copilot Arena);</text>
+  <text x="684" y="628" font-family="Arial, Helvetica, sans-serif" font-size="9.7" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">provide testable operational grounds for six-item checks and weighted communal support</text>
+</svg>

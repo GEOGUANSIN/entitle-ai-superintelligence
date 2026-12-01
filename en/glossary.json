@@ -1,0 +1,1534 @@
+{
+  "体验": {
+    "term": "experience",
+    "english": "",
+    "definition": "The process and feeling lived through from the subject’s own side as an activity occurs; chiefly phenomenal experience in this work.",
+    "note": "",
+    "definitionNo": "1.1",
+    "chapter": 1,
+    "source": "01-the-question.html#english-definition-1-1"
+  },
+  "练习": {
+    "term": "practice",
+    "english": "",
+    "definition": "What the subject learns by actually doing and accumulates as skill through past activities. The number of repetitions alone does not determine how the present performance is experienced.",
+    "note": "",
+    "definitionNo": "1.1",
+    "chapter": 1,
+    "source": "01-the-question.html#english-definition-1-1"
+  },
+  "镜像自身": {
+    "term": "specular self-image",
+    "english": "",
+    "definition": "The image experienced as oneself in activity before a mirror, carrying one’s expectation and the will that can unfold there.",
+    "note": "",
+    "definitionNo": "2.1",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-1"
+  },
+  "预期": {
+    "term": "expectation",
+    "english": "",
+    "definition": "The state toward which an activity is directed and relative to which its changes are experienced as good or bad, successful or unsuccessful. It is not merely a prediction.",
+    "note": "",
+    "definitionNo": "2.1",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-1"
+  },
+  "意愿": {
+    "term": "will",
+    "english": "",
+    "definition": "Concrete potential for action grasped as one’s own within a self-image. When proficient, the action can be continued directly; will is distinct from yearning for a result without the corresponding readiness.",
+    "note": "",
+    "definitionNo": "2.1",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-1"
+  },
+  "明白程度": {
+    "term": "clarity",
+    "english": "",
+    "definition": "The degree to which the parts of a self-image and their functional experience form a unity, including the integrity of media and the smoothness of connections and continuations. This concerns experiential unity, not visual sharpness.",
+    "note": "",
+    "definitionNo": "2.2",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-2"
+  },
+  "单纯表现": {
+    "term": "mere performance",
+    "english": "",
+    "definition": "An activity considered simply as occurring, without specifying whose expectation and will give it a functional direction.",
+    "note": "",
+    "definitionNo": "2.3",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-3"
+  },
+  "功能表现": {
+    "term": "functional performance",
+    "english": "",
+    "definition": "An activity directed toward someone’s expectation, unfolded through their will, and good or bad, successful or unsuccessful relative to that expectation.",
+    "note": "",
+    "definitionNo": "2.3",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-3"
+  },
+  "熟练程度": {
+    "term": "proficiency",
+    "english": "",
+    "definition": "The quality of a self-image’s transformation toward an expectation, considered through smoothness, direct readiness, and the extent to which the expectation is met.",
+    "note": "",
+    "definitionNo": "2.4",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-4"
+  },
+  "动作的流畅程度": {
+    "term": "smoothness",
+    "english": "",
+    "definition": "The extent to which action proceeds continuously without repeated pauses, searching, or renewed coordination. It is not simply speed.",
+    "note": "",
+    "definitionNo": "2.4",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-4"
+  },
+  "直接预备程度": {
+    "term": "direct readiness",
+    "english": "",
+    "definition": "The extent to which ways of continuing action are already available and can unfold directly through will, without searching anew for how to realize them.",
+    "note": "",
+    "definitionNo": "2.4",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-4"
+  },
+  "演变达到预期的程度": {
+    "term": "expectation-meeting",
+    "english": "",
+    "definition": "The extent to which the transformation realizes the expected state. Smooth and readily available action may still fail to meet an expectation.",
+    "note": "",
+    "definitionNo": "2.4",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-4"
+  },
+  "改善": {
+    "term": "improvement",
+    "english": "",
+    "definition": "An increase in proficiency: smoother action, more directly available possibilities, or more dependable realization of an expectation.",
+    "note": "",
+    "definitionNo": "2.4",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-4"
+  },
+  "运用智能的印象": {
+    "term": "impression of applying intelligence",
+    "english": "",
+    "definition": "The experience of applying one’s intelligence in an activity, whether through improvement, proficient completion, or effort and trial under obstruction. Success is not required, and the impression alone does not establish actual intelligence.",
+    "note": "",
+    "definitionNo": "2.5",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-5"
+  },
+  "个人限定": {
+    "term": "individual restriction",
+    "english": "",
+    "definition": "The subject has experience, and the expectation and will involved in the analyzed impression are ascribed to the self rather than to an other. The subject need not be alone.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 2
+  },
+  "镜面限定": {
+    "term": "mirror restriction",
+    "english": "",
+    "definition": "The relevant bodily parts and changes are visible only through a mirror, and the subject uses that reflected information to guide the activity. This restriction belongs to the mirror argument, not to every case of broad reflection.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 2
+  },
+  "狭义反映": {
+    "term": "narrow reflection",
+    "english": "",
+    "definition": "Reflection in the mirror case: experiencing a specular self-image, grasping one’s expectation and will in it, and experiencing its transformation toward that expectation.",
+    "note": "",
+    "definitionNo": "2.6",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-6"
+  },
+  "广义反映": {
+    "term": "broad reflection",
+    "english": "",
+    "definition": "Experiencing, through media, a self-image carrying one’s expectation and will, and experiencing realization, proficiency, improvement, or obstruction in its transformation toward the expectation.",
+    "note": "",
+    "definitionNo": "2.6",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-6"
+  },
+  "主体": {
+    "term": "subject",
+    "english": "",
+    "definition": "The one who has experience in the activity being analyzed.",
+    "note": "",
+    "definitionNo": "2.7",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-7"
+  },
+  "媒介": {
+    "term": "media",
+    "english": "",
+    "definition": "The conditions and resources through which a subject experiences a self-image and its transformation, including the body, tools, symbols, feedback, knowledge, memory, and acquired operations.",
+    "note": "",
+    "definitionNo": "2.7",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-7"
+  },
+  "交互性的媒介": {
+    "term": "interactive media",
+    "english": "",
+    "definition": "Media that participate through interaction and feedback between the subject and external objects, environments, or processes.",
+    "note": "",
+    "definitionNo": "2.7",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-7"
+  },
+  "占有性的媒介": {
+    "term": "possessive media",
+    "english": "",
+    "definition": "Conditions and resources brought into an activity as already held, directly accessible, and available for the subject’s use and direction. They are not confined to mental contents and need not be legally owned.",
+    "note": "",
+    "definitionNo": "2.7",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-7"
+  },
+  "可及性与排他性": {
+    "term": "accessibility and exclusivity",
+    "english": "",
+    "definition": "The relation in which possessive media are available for the subject’s direct use and direction in the current activity, without renewed negotiation with an external process or other party. This does not imply legal exclusivity.",
+    "note": "",
+    "definitionNo": "2.7",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-7"
+  },
+  "自身成像": {
+    "term": "self-image",
+    "english": "",
+    "definition": "The experience of relevant parts of an activity as one’s own whole, carrying one’s expectation and the will that can unfold. Unfamiliarity or obstruction need not eliminate the self-image.",
+    "note": "",
+    "definitionNo": "2.8",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-8"
+  },
+  "功能性体验": {
+    "term": "functional experience",
+    "english": "",
+    "definition": "Experience of an activity and its changes in relation to one’s expectation, possible will, and realization, including their goodness or badness. This differs from an external description of usefulness.",
+    "note": "",
+    "definitionNo": "2.8",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-8"
+  },
+  "演变": {
+    "term": "transformation",
+    "english": "",
+    "definition": "Experienced change in a self-image relative to expectation, including advance, departure, correction, and hindrance. Transformation need not be improvement and does not itself confirm an objective change.",
+    "note": "",
+    "definitionNo": "2.9",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-9"
+  },
+  "主动的演变": {
+    "term": "active transformation",
+    "english": "",
+    "definition": "Transformation experienced through operations actively unfolded by the subject’s will.",
+    "note": "",
+    "definitionNo": "2.9",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-9"
+  },
+  "被动的演变": {
+    "term": "passive transformation",
+    "english": "",
+    "definition": "Transformation received or undergone without the subject directly performing the corresponding operation. Reception can still belong to a continuing will.",
+    "note": "",
+    "definitionNo": "2.9",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-9"
+  },
+  "广义反映的结构化分析": {
+    "term": "structured analysis of broad reflection",
+    "english": "",
+    "definition": "Analysis of an impression of applying intelligence through five connected aspects: media, self-image, transformation, proficiency, and improvement. Their experiential relations do not alone confirm actual intelligence or increased capacity.",
+    "note": "",
+    "definitionNo": "2.10",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-10"
+  },
+  "媒介的完整性": {
+    "term": "integrity of media",
+    "english": "",
+    "definition": "The adequacy and continuity of the media through which the relevant self-image and transformation can be experienced and continued.",
+    "note": "",
+    "definitionNo": "2.11",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-11"
+  },
+  "受阻印象": {
+    "term": "impression of hindrance",
+    "english": "",
+    "definition": "The experience of grasping an expectation and the relevant operations but being unable to realize the will smoothly through the current media. This differs from not yet having found a way to proceed; local hindrance need not eliminate the self-image.",
+    "note": "",
+    "definitionNo": "2.11",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-11"
+  },
+  "他者": {
+    "term": "other",
+    "english": "",
+    "definition": "A party other than the self that appears as another party in the subject’s experience.",
+    "note": "",
+    "definitionNo": "3.1",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-1"
+  },
+  "承载者": {
+    "term": "bearer",
+    "english": "",
+    "definition": "The person, technical system, or other real entity to which an image of another self corresponds. Experiencing an other does not guarantee such a correspondent exists.",
+    "note": "",
+    "definitionNo": "3.1",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-1"
+  },
+  "他者成像": {
+    "term": "image of another self",
+    "english": "",
+    "definition": "An image of activity held in one’s experience that carries expectation and will as they appear from another party’s side. It is not that party’s own experience and need not have a real bearer.",
+    "note": "",
+    "definitionNo": "3.2",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-2"
+  },
+  "共鸣": {
+    "term": "resonance",
+    "english": "",
+    "definition": "A performance in which the subject follows, through their own body or other media, expectation and will carried by an image of another self; the relevant continuation still depends on that guidance.",
+    "note": "",
+    "definitionNo": "3.2",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-2"
+  },
+  "原生共鸣": {
+    "term": "primary resonance",
+    "english": "",
+    "definition": "Resonance in which the other’s expectation and will are presented first and draw out the corresponding reflection and transformation of one’s own.",
+    "note": "",
+    "definitionNo": "3.3",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-3"
+  },
+  "次生共鸣": {
+    "term": "secondary resonance",
+    "english": "",
+    "definition": "Resonance in which an image of another self forms within the transformation of one’s own reflection or cooperation, and one subsequently follows its expectation and will.",
+    "note": "",
+    "definitionNo": "3.3",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-3"
+  },
+  "自动化": {
+    "term": "automation",
+    "english": "",
+    "definition": "Another’s undertaking part of the transformation in one’s own reflection while the activity is still experienced as unfolding one’s own expectation and will. The other need not be a machine.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "偏离": {
+    "term": "departure",
+    "english": "",
+    "definition": "A concrete step or result that differs from the way of proceeding the subject was prepared to take. A departure alone does not establish an other’s expectation or will.",
+    "note": "",
+    "definitionNo": "3.4",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-4"
+  },
+  "对齐": {
+    "term": "alignment",
+    "english": "",
+    "definition": "The experienced agreement, in a concrete respect, between the expectation and will carried by an image of another self and those carried by the self-image.",
+    "note": "",
+    "definitionNo": "3.4",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-4"
+  },
+  "失配": {
+    "term": "misalignment",
+    "english": "",
+    "definition": "The experienced disagreement, in a concrete respect, between the expectation or will carried by an image of another self and those carried by the self-image. Difference alone is not inferiority or failure.",
+    "note": "",
+    "definitionNo": "3.4",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-4"
+  },
+  "形象的较优与较劣": {
+    "term": "superiority and inferiority of images",
+    "english": "",
+    "definition": "Comparison of whether an image of another offers an appropriate expectation not yet grasped, or a realizable path not yet prepared but open to checking and following, relative to the subject’s currently direct readiness. The baseline is not all knowledge accumulated over a lifetime.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "他者形象的准确性": {
+    "term": "accuracy of the image of another",
+    "english": "",
+    "definition": "The extent to which an image of another withstands further checks of the other’s actual work and its source. This differs from alignment between images and from superiority in a particular respect.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "协作": {
+    "term": "cooperation",
+    "english": "",
+    "definition": "Reflection in which another’s contribution realizes part of the transformation while the subject continues to experience the unfolding of their own expectation and will.",
+    "note": "",
+    "definitionNo": "3.5",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-5"
+  },
+  "相互协作": {
+    "term": "mutual cooperation",
+    "english": "",
+    "definition": "Cooperation in which both parties incorporate the other’s contribution into their own reflection and, in relevant respects, follow images of the other formed in cooperation through secondary resonance.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "协作中智能发源的印象": {
+    "term": "impression of intelligence originating in cooperation",
+    "english": "",
+    "definition": "An impression that an other’s contribution originates intelligence beyond one’s existing readiness, arising through automation, misalignment, and partial superiority in cooperation.",
+    "note": "",
+    "definitionNo": "3.6",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-6"
+  },
+  "智能归因": {
+    "term": "intelligence attribution",
+    "english": "",
+    "definition": "Judging that intelligence is attributable to an other or bearer on the basis of an experienced or reported contribution. The judgment remains open to checking and revision.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "原生印象与次生印象": {
+    "term": "primary and secondary impressions",
+    "english": "",
+    "definition": "The distinction between an impression arising in one’s own encounter with a contribution and an impression formed through another’s report or presentation of such an encounter.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "体验证词": {
+    "term": "experiential testimony",
+    "english": "",
+    "definition": "A report offered and owned by a participant on the basis of their own cooperation, concerning an experience of intelligence originating and the corresponding attribution judgment, with responsibility for clarification and correction. The report may affirm, deny, or withhold judgment; its label does not guarantee truth or qualification.",
+    "note": "",
+    "definitionNo": "3.7",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-7"
+  },
+  "体验证词报告者": {
+    "term": "experiential testifier",
+    "english": "",
+    "definition": "A participant who offers and owns experiential testimony and assumes responsibility for it. Qualification depends on checkable participation and the ability to explain and answer questions, not on already proving the report true or the reporter conscious.",
+    "note": "",
+    "definitionNo": "3.7",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-7"
+  },
+  "体验证词社群": {
+    "term": "community of experiential testimony",
+    "english": "",
+    "definition": "A community of reporters who cooperate with a candidate bearer in relevant practice, depend on its contributions, and can exchange, compare, and assess testimony. Membership does not require agreement on intelligence attribution.",
+    "note": "",
+    "definitionNo": "3.8",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-8"
+  },
+  "社群的体验领域": {
+    "term": "community’s domain of experience",
+    "english": "",
+    "definition": "The range of activities and experiences within which a community can understand and assess the relevant contributions and testimony.",
+    "note": "",
+    "definitionNo": "3.8",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-8"
+  },
+  "证词的体验领域": {
+    "term": "testimony’s domain of experience",
+    "english": "",
+    "definition": "The range of activity and experiential content addressed by a particular report, whose fit with the community’s domain requires examination.",
+    "note": "",
+    "definitionNo": "3.8",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-8"
+  },
+  "类别": {
+    "term": "category",
+    "english": "",
+    "definition": "The kind of work recognized by an intelligence title, such as programming or driving. The domain further specifies the types of cooperative experience in tasks and situations that support that recognition.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "具体出现": {
+    "term": "occurrence",
+    "english": "",
+    "definition": "An identifiable instance of a bearer or contribution in a particular situation, to which a report’s attribution must be connected.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "社群称号授予": {
+    "term": "community entitlement",
+    "english": "",
+    "definition": "A community’s acceptance of testimony it regards as sufficient, qualified, appropriately independent, and weighty as a continuing attribution of intelligence to a specified bearer, thereby recognizing a standing. Actual conferral and its justification remain separate questions.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "智能称号": {
+    "term": "title of intelligence",
+    "english": "",
+    "definition": "Recognized standing formed by a community’s continuing attribution of intelligence to a bearer within a specified category and shared domain of experience. It is not permission to deploy, use, or delegate work.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "领域之内的智能": {
+    "term": "intelligence within a domain",
+    "english": "",
+    "definition": "In Chapter 3’s category-based definition, a community of experiential testimony that depends on cooperation with a bearer has conferred an intelligence title within a specified category and shared domain. This describes recognition; whether it is warranted and how it relates to Chapter 4’s definition require further examination.",
+    "note": "",
+    "definitionNo": "3.9",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-9"
+  },
+  "有依据的智能称号授予": {
+    "term": "warranted intelligence entitlement",
+    "english": "",
+    "definition": "Recognition of intelligence supported by adequate grounds concerning contributions, attribution, testimony, domain fitness, and counterevidence, rather than by recognition alone.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "六项同源核查": {
+    "term": "six checks on the same experiential account",
+    "english": "",
+    "definition": "Checking the self-image, other-image, correspondence to the bearer’s occurrence, automation, misalignment, and partial superiority within the same reported cooperation and image pair. These cannot be assembled from unrelated reports.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "加权支持比例": {
+    "term": "weighted support ratio",
+    "english": "",
+    "definition": "In Chapter 3’s operational assessment scheme, the weight of checked affirmative support divided by the total weight of relevant testimony. Rules must distinguish substantive counterevidence from nondiscriminating encounters, allow zero or low weight for the latter, and conserve weight when dependent sources are split. The ratio is neither a probability nor a degree of intelligence.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "发源性智能归因": {
+    "term": "originating intelligence attribution",
+    "english": "",
+    "definition": "Attribution grounded in an impression that the other’s contribution goes beyond the cooperator’s existing readiness, rather than merely executing a procedure already prepared.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 3
+  },
+  "智能": {
+    "term": "intelligence",
+    "english": "",
+    "definition": "In the proposed socio-phenomenal definition, warranted standing of intelligence attribution grounded in a bearer’s own capacities and contributions within a specified community, domain, and period.",
+    "note": "",
+    "definitionNo": "4.1",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-1"
+  },
+  "智能的社群性体验理论": {
+    "term": "socio-phenomenal account",
+    "english": "",
+    "definition": "The account that connects individual experience of contributions, checkable testimony, and community judgment, and proposes to explicate intelligence as warranted relational standing grounded in capacities.",
+    "note": "",
+    "definitionNo": "4.1",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-1"
+  },
+  "有依据的智能归因地位": {
+    "term": "warranted standing of intelligence attribution",
+    "english": "",
+    "definition": "Standing as a source of understanding and guidance that withstands scrutiny in common practice. It differs both from actual enthusiasm and from underlying capacities considered in isolation.",
+    "note": "",
+    "definitionNo": "4.1",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-1"
+  },
+  "人工智能": {
+    "term": "artificial intelligence",
+    "english": "",
+    "definition": "In the proposed definition, a bearer formed through making that possesses warranted intelligence standing within a specified community and domain.",
+    "note": "",
+    "definitionNo": "4.2",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-2"
+  },
+  "人工来源": {
+    "term": "artificial origin",
+    "english": "",
+    "definition": "The bearer’s formation as that object depends on making, such as design, engineering, programming, training, or construction. Not every property or performance must have been foreseen, and artificial origin does not itself confer intelligence.",
+    "note": "",
+    "definitionNo": "4.2",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-2"
+  },
+  "构成进路类理论": {
+    "term": "material approach",
+    "english": "",
+    "definition": "An approach that characterizes intelligence through the structures, capacities, or mechanisms constituting it. Evidence of performance does not by itself settle a common constitution.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 4
+  },
+  "功效进路类理论": {
+    "term": "instrumental approach",
+    "english": "",
+    "definition": "An approach that characterizes intelligence through successful performance, achievement, or efficacy relative to tasks and goals.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 4
+  },
+  "模仿游戏": {
+    "term": "imitation game",
+    "english": "",
+    "definition": "A three-party human–machine discrimination arrangement in which an interrogator attempts to distinguish a machine’s responses from a human’s under specified conditions.",
+    "note": "",
+    "definitionNo": "4.3",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-3"
+  },
+  "协作游戏": {
+    "term": "cooperation game",
+    "english": "",
+    "definition": "An assessment arrangement centered on cooperation, in which participants examine contributions relative to their own readiness, expectations, and possibilities for checking and adjustment.",
+    "note": "",
+    "definitionNo": "4.4",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-4"
+  },
+  "领域内的较优智能": {
+    "term": "superior intelligence within a domain",
+    "english": "",
+    "definition": "A bearer with established intelligence standing is warrantedly superior to specified comparison members in important respects within a domain and can undertake the work compared. This is generally bounded or partially ordered superiority, not superiority to every member in every important respect.",
+    "note": "",
+    "definitionNo": "4.5",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-5"
+  },
+  "顺承": {
+    "term": "concession",
+    "english": "",
+    "definition": "Adjustment of one’s own expectation and will to incorporate another’s dependable contribution, eliminating relevant misalignment while activity may continue to depend on the other.",
+    "note": "",
+    "definitionNo": "4.6",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-6"
+  },
+  "超级智能": {
+    "term": "superintelligence",
+    "english": "",
+    "definition": "A bearer with established artificial-intelligence standing is warrantedly superior to every relevant community member in every important respect of a specified domain, with dependable capacities and grounds for checking its ability to undertake the main transformations, including diagnosis and improvement where applicable. Actual delegation and concession are not defining conditions.",
+    "note": "",
+    "definitionNo": "4.7",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-7"
+  },
+  "通用超级人工智能": {
+    "term": "general artificial superintelligence",
+    "english": "",
+    "definition": "Artificial superintelligence with a general range across relevant domains, rather than superiority restricted to one task or narrow domain.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 4
+  },
+  "制度性的任务分配": {
+    "term": "institutional task allocation",
+    "english": "",
+    "definition": "An organization’s or platform’s arrangement of which transformations systems undertake and which opportunities for exploration, trial, and interdependent participation humans retain. Equally reliable systems can have different consequences for living under different arrangements.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 4
+  },
+  "探究式顺承": {
+    "term": "exploratory concession",
+    "english": "",
+    "definition": "Concession reached through examination and adjustment of the other’s contribution, while continuing to seek grounds for reliance and possibilities for revision.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 4
+  },
+  "被动顺承": {
+    "term": "passive concession",
+    "english": "",
+    "definition": "A practical path in which members accept and continue contributions within institutional arrangements that favor short-term output and low coordination friction while systems take over much of the work. It describes participation and readiness, not a defining condition of superintelligence.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 4
+  },
+  "生产": {
+    "term": "production",
+    "english": "",
+    "definition": "Activity that brings about goods, services, or conditions through which living and further activity can be sustained.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "劳动": {
+    "term": "work",
+    "english": "",
+    "definition": "Activity that supplies goods and services needed for living, or secures and maintains access to them, through making, operating, judging, coordinating, or managing. It includes paid work, unpaid domestic care, and active resource management, but not mere asset ownership or receipt of income.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "消费": {
+    "term": "consumption",
+    "english": "",
+    "definition": "Use or enjoyment of available goods, services, or experiences in living. Improved provision does not by itself establish sustained participation or identity.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "反映的物质保障": {
+    "term": "substantive supports of reflection",
+    "english": "",
+    "definition": "Bodily conditions and material supports that enable reflection, such as rest, care, materials, tools, and space for activity.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "消费式繁荣": {
+    "term": "consumerist prosperity",
+    "english": "",
+    "definition": "A condition in which a person can continue to obtain and use abundant goods and services without securing consumption through their own work, with material support for continued experience and ample opportunities to remove pain and obtain enjoyment. This does not guarantee continuing supports for significance and worth.",
+    "note": "",
+    "definitionNo": "5.1",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-1"
+  },
+  "生活": {
+    "term": "living",
+    "english": "",
+    "definition": "The continuation of phenomenal experience in this analysis, whether within one activity or across different settings and activities.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "体验的视界": {
+    "term": "horizon of experience",
+    "english": "",
+    "definition": "The temporal range within which experiences and activities are connected and evaluated as parts of living.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "近期视界下的生活": {
+    "term": "living within a short horizon",
+    "english": "",
+    "definition": "A stretch of living bounded by the natural end of the experience under consideration. Its duration depends on the activity, not a fixed number of minutes or hours.",
+    "note": "",
+    "definitionNo": "5.2",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-2"
+  },
+  "远期视界下的生活": {
+    "term": "living within a long horizon",
+    "english": "",
+    "definition": "Living across different activities and settings considered over the span of a human life. This requires neither foreseeing every event nor predicting lifespan.",
+    "note": "",
+    "definitionNo": "5.2",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-2"
+  },
+  "生活的预期": {
+    "term": "expectation of living",
+    "english": "",
+    "definition": "The expected direction or condition against which the course of one’s living is experienced and evaluated.",
+    "note": "",
+    "definitionNo": "5.2",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-2"
+  },
+  "生活的意愿": {
+    "term": "will of living",
+    "english": "",
+    "definition": "The direction of activity through which one continues and organizes living toward its expectations.",
+    "note": "",
+    "definitionNo": "5.2",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-2"
+  },
+  "功能性体验品质": {
+    "term": "functional qualities of experience",
+    "english": "",
+    "definition": "Qualities through which experience is undergone as bad or good by their role in attention and temporal continuation within experience. The chapter develops pain and enjoyment; functional does not mean biological usefulness.",
+    "note": "",
+    "definitionNo": "5.3",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-3"
+  },
+  "痛苦": {
+    "term": "pain",
+    "english": "",
+    "definition": "A bad functional quality of experience within a short horizon, phenomenally operating as an unavoidable point of attention. Used broadly, it includes bodily pain and psychological distress.",
+    "note": "",
+    "definitionNo": "5.3",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-3"
+  },
+  "享受": {
+    "term": "enjoyment",
+    "english": "",
+    "definition": "A good functional quality of experience within a short horizon: attendance is sustained along the unfolding experience, and continuing it is itself felt as good. It is not automatically equivalent to pleasure or general satisfaction.",
+    "note": "",
+    "definitionNo": "5.3",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-3"
+  },
+  "不可避开的注意之点": {
+    "term": "point of unavoidable attention",
+    "english": "",
+    "definition": "A disturbance or obstruction that repeatedly claims attention and cannot simply be passed over in continuing the relevant activity.",
+    "note": "",
+    "definitionNo": "5.3",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-3"
+  },
+  "非偶然延续的留意之线": {
+    "term": "line of non-accidental attendance",
+    "english": "",
+    "definition": "A sustained involvement in an activity that continues through its own experiential organization rather than through a merely accidental succession of stimuli.",
+    "note": "",
+    "definitionNo": "5.3",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-3"
+  },
+  "身份": {
+    "term": "self-identity",
+    "english": "",
+    "definition": "The continuing practical organization of a person’s bodily, material, cognitive, emotional, normative, and relational possessions. It can persist through change and include conflicts or capacities not currently exercised; it is neither merely a social label nor a fixed inventory of skills.",
+    "note": "",
+    "definitionNo": "5.4",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-4"
+  },
+  "所有物": {
+    "term": "possessions",
+    "english": "",
+    "definition": "Resources and their organization available for a subject’s use and reliance in identity, including the body, capacities, relationships, memories, and tools. Some enter particular activities as media. Possessions can include shared resources and relational readiness rather than only legal property.",
+    "note": "",
+    "definitionNo": "5.4",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-4"
+  },
+  "自身": {
+    "term": "self",
+    "english": "",
+    "definition": "The person who continues living across activities and holds and uses relevant possessions. Self-identity describes how those possessions are organized.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "具体内省": {
+    "term": "grounded introspection",
+    "english": "",
+    "definition": "Reflection on identity based on concrete experience: using traces of experience and available possessive media to examine which possessions the experience used, maintained, increased, or changed, and their role in subsequent living. It may occur during an activity or retrospectively.",
+    "note": "",
+    "definitionNo": "5.5",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-5"
+  },
+  "评定": {
+    "term": "qualification",
+    "english": "",
+    "definition": "Feeling and evaluating, in grounded introspection, an activity’s contribution to self-identity and continued living. This is distinct from qualification in the institutional sense of professional credentials.",
+    "note": "",
+    "definitionNo": "5.5",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-5"
+  },
+  "内省性体验品质": {
+    "term": "introspective qualities of experience",
+    "english": "",
+    "definition": "Qualities an experience presents when, in grounded introspection, a person relates an activity to identity and feels and evaluates its contribution to continued living. The chapter develops significance and worth.",
+    "note": "",
+    "definitionNo": "5.6",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-6"
+  },
+  "意义": {
+    "term": "significance",
+    "english": "",
+    "definition": "A good introspective quality concerning living within a long horizon: feeling that available possessive media are maintained or increased, supporting further understanding, judgment, action, and living. These include bodily proficiency, tools, memories, habits, and standards of judgment, not only knowledge.",
+    "note": "",
+    "definitionNo": "5.6",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-6"
+  },
+  "价值": {
+    "term": "worth",
+    "english": "",
+    "definition": "A good introspective quality concerning living within a long horizon: feeling that cooperators rely on one’s judgment and readiness, sustaining identity’s relations. In the relevant respect, one’s expectation or readiness has or gains a local advantage over the experienced image of the other, making one’s intelligent contribution dependable support. This differs from moral and economic value.",
+    "note": "",
+    "definitionNo": "5.6",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-6"
+  },
+  "自我": {
+    "term": "ego",
+    "english": "",
+    "definition": "A more abstract organization of identity formed as traces of experience, experiential qualities, and identity inputs become connected and sedimented through continued living. It lets the subject grasp across activities what matters and how they are prepared to continue. This is distinct from Freud’s use of ego.",
+    "note": "",
+    "definitionNo": "5.7",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-7"
+  },
+  "自我内省": {
+    "term": "egoistic introspection",
+    "english": "",
+    "definition": "Reflection based on the organization of the ego, bringing experiential traces, available media, relationships, and commitments into a self-image to evaluate living arrangements and grasp realizable possibilities. Egoistic here does not mean selfish.",
+    "note": "",
+    "definitionNo": "5.7",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-7"
+  },
+  "体验痕迹": {
+    "term": "traces of experience",
+    "english": "",
+    "definition": "Retained residues of experience through which past activity can enter present self-understanding and evaluation.",
+    "note": "",
+    "definitionNo": "5.7",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-7"
+  },
+  "身份投入": {
+    "term": "identity inputs",
+    "english": "",
+    "definition": "The activities, capacities, relations, and experiential materials through which an identity is sustained and can be taken up in evaluation.",
+    "note": "",
+    "definitionNo": "5.7",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-7"
+  },
+  "身份收窄": {
+    "term": "self-identity narrowing",
+    "english": "",
+    "definition": "The gradual loss of accessibility or usability of possessive media and their organization previously available for reflection, while new constituents do not yet provide adequate support.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "自我收窄": {
+    "term": "ego narrowing",
+    "english": "",
+    "definition": "A gradual reduction in the possibilities for living that the ego’s organization can grasp, evaluate as worth pursuing, and prepare to realize.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "体验与消费的收窄": {
+    "term": "narrowing of experience and consumption",
+    "english": "",
+    "definition": "Concentration of actual activity and the use of goods and services around fewer kinds of identity inputs and possibilities for living, making learning, practice, and cooperation less varied. Consumption quantities, product variety, and sensory stimulation need not decrease.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "生活的坍缩循环": {
+    "term": "collapsing cycle of life",
+    "english": "",
+    "definition": "A reinforcing process in which weakened participation, narrowed identity, reduced experiential materials, and diminished evaluation further restrict living.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "空荡神游": {
+    "term": "impoverished immersion",
+    "english": "",
+    "definition": "Immersion in supplied experience that offers little sustained participation or material for maintaining and developing identity.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 5
+  },
+  "重新安置": {
+    "term": "repositioning",
+    "english": "",
+    "definition": "Following disruption of an activity’s important contribution to identity, forming and attempting a new plan of ego investment by rearranging time, attention, capacities, and relations to renew sources of significance and worth. Success depends on actual participation.",
+    "note": "",
+    "definitionNo": "5.8",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-8"
+  },
+  "失去自身之伤害": {
+    "term": "harm of losing-self",
+    "english": "",
+    "definition": "Actual frustration of long-horizon expectations or will of living caused by interruption of important identity supports before adequate replacements form. It can be partial or temporary without total skill loss or an established collapsing cycle.",
+    "note": "",
+    "definitionNo": "5.9",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-9"
+  },
+  "伤害他人": {
+    "term": "harming another",
+    "english": "",
+    "definition": "Within this chapter’s scope, causing another an actual setback to the interests specified in Definition 5.9 through one’s conduct, including establishing or maintaining an arrangement.",
+    "note": "",
+    "definitionNo": "5.9",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-9"
+  },
+  "超级人工智能部署造成的失去自身之伤害": {
+    "term": "harm of losing-self caused by superintelligence deployment",
+    "english": "",
+    "definition": "A deployer’s interruption of others’ important identity supports through deployment and reorganization of activity, where repositioning fails to renew those supports and long-horizon expectations or will of living are actually frustrated. Deployment or task replacement alone does not establish this causal judgment.",
+    "note": "",
+    "definitionNo": "5.9",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-9"
+  },
+  "通胀之下的身份": {
+    "term": "identity under inflation",
+    "english": "",
+    "definition": "A situation in which existing knowledge, capacities, tools, and relational readiness remain intact, but more capable and accessible intelligence, through concession and institutional reorganization, reduces their local comparative advantage and the need to exercise them personally, diluting their identity contribution without adequate new supports.",
+    "note": "",
+    "definitionNo": "5.10",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-10"
+  },
+  "身份通胀": {
+    "term": "identity inflation",
+    "english": "",
+    "definition": "The widespread social dilution of identity contributions through common deployment and organizational arrangements across domains, constricting the overall space for repositioning. This differs from individual skill decay and does not entail equal harm to everyone.",
+    "note": "",
+    "definitionNo": "5.10",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-10"
+  },
+  "自然条件": {
+    "term": "natural conditions",
+    "english": "",
+    "definition": "Relative to an occasion of reflection, the existing conditions that support and constrain it, including bodily capacities, objects and knowledge, material environments and laws, institutional rules, and cooperative arrangements. This broad use does not imply equal alterability of all conditions.",
+    "note": "",
+    "definitionNo": "6.1",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-1"
+  },
+  "生物构成": {
+    "term": "biological constitution",
+    "english": "",
+    "definition": "The bodily part of natural conditions, most directly at issue when the chapter discusses human natural constitution. Natural conditions also include external environments, technologies, and institutions.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 6
+  },
+  "演变自然条件": {
+    "term": "transformation of natural conditions",
+    "english": "",
+    "definition": "Making conditions previously presupposed by reflection into objects of further reflection: incorporating possible changes into a self-image, evaluating them by expectation, and attempting alteration through available will. Imagined change, readiness, and actual change must be distinguished; none transcends natural laws.",
+    "note": "",
+    "definitionNo": "6.2",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-2"
+  },
+  "演变自然的渴望": {
+    "term": "yearning to transform nature",
+    "english": "",
+    "definition": "Yearning, through egoistic introspection, for one’s identity and its supporting and limiting conditions to become different so that valued possibilities for living and participation become available. Yearning can precede and guide the formation of the corresponding action potential.",
+    "note": "",
+    "definitionNo": "6.3",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-3"
+  },
+  "异化": {
+    "term": "alienation",
+    "english": "",
+    "definition": "From a new ego organization and identity pursuit, experiencing existing natural conditions as conflicting with expected living and seeking to reconstruct those conditions. Actual replacement can alter or overturn the earlier organization of life. The definition does not prejudge moral goodness or badness.",
+    "note": "",
+    "definitionNo": "6.4",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-4"
+  },
+  "生活的异化循环": {
+    "term": "alienating cycle of life",
+    "english": "",
+    "definition": "A conditional feedback process: significance and worth from new participation enter the ego and motivate yearning to reconstruct conditions; when action becomes available, changed conditions support new participation, whose gains motivate further reconstruction. It need not occur and does not presuppose failed participation.",
+    "note": "",
+    "definitionNo": "6.4",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-4"
+  },
+  "人造人": {
+    "term": "artificial human",
+    "english": "",
+    "definition": "A human subject who changes the constitution of their body and experiential capacities through engineering and thereby reorganizes continuing identity and living. Merely replacing external tools or rules or forming AI relationships is insufficient.",
+    "note": "",
+    "definitionNo": "6.5",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-5"
+  },
+  "超人机构": {
+    "term": "superintelligence-led institution",
+    "english": "",
+    "definition": "An institution whose organization and direction depend substantially on superintelligent systems, while responsibilities for advice, implementation, and consequences remain distinguishable.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 6
+  },
+  "超人时代": {
+    "term": "age of superintelligence",
+    "english": "",
+    "definition": "The envisaged social conditions in which superintelligent systems widely shape provision, participation, institutions, and living.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 6
+  },
+  "人造人悖论": {
+    "term": "paradox of the artificial human",
+    "english": "",
+    "definition": "The evaluative predicament in which the same transition produces a new life through technology, cooperation, and institutions while reorganizing identity, natural conditions, and ego, thereby changing the preferences and grounds by which life is evaluated. Later endorsement alone cannot justify the whole transition; earlier refusal has no automatic final priority.",
+    "note": "",
+    "definitionNo": "6.6",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-6"
+  },
+  "认识依赖": {
+    "term": "epistemic dependence",
+    "english": "",
+    "definition": "Reliance on others for knowledge or judgment that one cannot establish independently. Dependence requires grounds and checks; it is not automatically blind faith.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 6
+  },
+  "体验中的价值": {
+    "term": "experiential worth",
+    "english": "",
+    "definition": "Worth in this work’s sense: the quality of feeling, in grounded introspection, that one’s intelligent contribution is relied upon and sustains or develops identity’s relational supports. This is distinct from moral value and ethical justification.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 6
+  },
+  "道德价值": {
+    "term": "moral values",
+    "english": "",
+    "definition": "Evaluative considerations used in moral judgment, distinct from a subject’s satisfaction with or experiential valuation of their life.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 6
+  },
+  "伦理正当化": {
+    "term": "ethical justification",
+    "english": "",
+    "definition": "The reasons that establish whether an action or alteration is morally permissible or warranted, beyond its being desired or later endorsed.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 6
+  },
+  "三类转变情形": {
+    "term": "three cases of transformation",
+    "english": "",
+    "definition": "The distinction among voluntary continuous growth, narrowed options or manipulated preferences, and informed authorized alteration of natural conditions.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 6
+  },
+  "人类生命形式与有限具身条件": {
+    "term": "human life-form and finite embodiment",
+    "english": "",
+    "definition": "The bodily limits, vulnerability, dependencies, and shared conditions of human living presupposed by many ethical concepts and forms of evaluation.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 6
+  },
+  "解释负担": {
+    "term": "burden of explanation",
+    "english": "",
+    "definition": "Faced with profound alteration of human life-forms, opponents must explain the independent moral weight of existing human forms; advocates of unconditional support must explain why normative concepts retain their content after their original conditions of living change. Neither side is assumed correct.",
+    "note": "",
+    "definitionNo": "",
+    "chapter": 6
+  },
+  "顺映": {
+    "term": "concession",
+    "english": "",
+    "definition": "Adjustment of one’s expectation and will to incorporate another’s dependable contribution, eliminating relevant misalignment while activity may continue to depend on the other.",
+    "note": "",
+    "definitionNo": "4.6",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-6"
+  },
+  "超级人工智能": {
+    "term": "artificial superintelligence",
+    "english": "",
+    "definition": "A bearer with established artificial-intelligence standing is warrantedly superior to every relevant community member in every important respect of a specified domain, with dependable capacities and grounds for checking its ability to undertake the main transformations, including diagnosis and improvement where applicable. Actual delegation and concession are not defining conditions.",
+    "note": "",
+    "definitionNo": "4.7",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-7"
+  },
+  "definition:1.1": {
+    "term": "Definition 1.1",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 1.1 (Experience and practice).</strong></p>\n<p><strong>Experience</strong> means phenomenal experience: the process and the feeling a subject lives through, from the subject’s own side, as the activity is happening. <strong>Practice</strong> is what a subject learns by actually doing, built up through past episodes of activity into a skill. Those past episodes are the history of that practice. How many times they have occurred does not by itself determine how the present performance is experienced.</p>\n</blockquote>",
+    "definitionNo": "1.1",
+    "chapter": 1,
+    "source": "01-the-question.html#english-definition-1-1"
+  },
+  "definition:2.1": {
+    "term": "Definition 2.1",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.1 (The specular self-image, expectation, and will).</strong></p>\n<p>The <strong>specular self-image</strong> is the image that the subject, in activity before a mirror, takes as themselves. It bears an expectation of how the figure ought to change, and a will that can be realized upon that figure.</p>\n<p><strong>Expectation</strong> is the subject’s grasp of the look the self-image ought to have, so that the present figure and its changes are experienced as good or bad, as meeting or departing from the state that is looked for. It need not appear as an explicitly spoken judgment or as a plan settled in advance.</p>\n<p><strong>Will</strong> is a concrete potential for action in the self-image. In proficient activity it is presented directly on the figure as an affordance ready to be taken up. The subject can let the movement unfold without calculating, step by step, the correspondence between bodily movement and change in the figure.</p>\n</blockquote>",
+    "definitionNo": "2.1",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-1"
+  },
+  "definition:2.2": {
+    "term": "Definition 2.2",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.2 (Clarity).</strong></p>\n<p><strong>Clarity</strong> is the degree to which the parts of the self-image fuse into one in the subject’s experience. It is shown in whether the subject can connect the figure that is seen, the feelings of the body, the expectation that is held, and the will that can be unfolded, and can directly grasp the good and bad of the present figure, the relation between its changes and the expectation, and how an adjustment might be made. This degree of unity includes two connected factors: whether the medium intactly supports the corresponding experience, and the smoothness with which the parts connect and follow one another in experience. When clarity is low, these connections may break because the medium is impaired, or they may still have to be felt out step by step. When clarity is high, the subject can grasp them smoothly as one whole. “Clarity” here names this unity in experience. It is distinct from the optical clarity of a mirror or a picture (on the integrity of the medium, see §2.7, Definition 2.11).</p>\n</blockquote>",
+    "definitionNo": "2.2",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-2"
+  },
+  "definition:2.3": {
+    "term": "Definition 2.3",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.3 (Mere performance and functional performance).</strong></p>\n<p>A <strong>mere performance</strong> is an activity considered only in the course of its occurrence, while its relation to anyone’s expectation and will is left unsettled. A <strong>functional performance</strong> is an activity oriented toward an expectation held by someone, unfolding through that person’s will, and having for that person a distinction of better and worse, of success and failure. The definition states the relation of an activity to expectation and will. How those relations are experienced in activity before a mirror still requires further analysis.</p>\n</blockquote>",
+    "definitionNo": "2.3",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-3"
+  },
+  "definition:2.4": {
+    "term": "Definition 2.4",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.4 (Proficiency and improvement).</strong></p>\n<p><strong>Proficiency</strong> is the quality of the self-image’s transformation toward the expectation. It appears in three connected aspects:</p>\n<ul>\n<li><p><strong>Smoothness of action</strong>: whether, as a movement unfolds, it can proceed continuously, without repeated pauses, searching, or fresh coordination. The comb, for example, can move continuously along the hair, and the subject need not stop after every short stretch to confirm the direction again. The concern is how the movement unfolds, and not only the speed of the movement.</p></li>\n<li><p><strong>Direct readiness</strong> of the realization of the will: the degree to which a movement available to be taken up in the self-image is already prepared, so that it can unfold directly with the will, without a fresh search for how to realize it. Seeing another lock of hair stick up, for example, the subject can directly change the direction or the angle of the combing. Smoothness of the movement now underway is one question. A further question, when an adjustment is needed, is whether other movements are available at once.</p></li>\n<li><p><strong>The degree to which the transformation meets the expectation</strong> (<em>expectation-meeting</em>): the degree to which the change in the self-image realizes the state the subject looks for. After the combing, for example, does the hair present the contour that was wanted, and has a place that was untidy been arranged? A movement may be smooth and available at any moment, and still fail to bring the figure to the expectation. This aspect describes the degree of agreement between the transformation and the expectation the subject holds.</p></li>\n</ul>\n<p><strong>Improvement</strong> is a rise in this proficiency: movement becomes smoother, more potentials for action can be realized directly, and the transformation meets the expectation with greater assurance. It can come about through enrichment or improvement of the media the subject holds, and through coordination and adaptation in practice. In experience, it appears as the subject’s sense of being more able to carry out an activity that formerly required effortful searching.</p>\n</blockquote>",
+    "definitionNo": "2.4",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-4"
+  },
+  "definition:2.5": {
+    "term": "Definition 2.5",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.5 (The impression of applying intelligence).</strong></p>\n<p>The <strong>impression of applying intelligence</strong> is the subject’s experience of feeling, in an activity, that they are applying intelligence. It may appear as improvement felt in searching and adjustment, as a direct and smooth completion felt in proficient action, or as the effort and the trying undergone when realization of the will is hindered. Whether a given attempt succeeds does not decide whether the impression is present. The impression itself is also insufficient to prove that the subject has in fact applied the corresponding intelligence.</p>\n</blockquote>",
+    "definitionNo": "2.5",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-5"
+  },
+  "definition:2.6": {
+    "term": "Definition 2.6",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.6 (Narrow reflection and broad reflection).</strong></p>\n<p><strong>Narrow reflection</strong> is the experience of reflection in the specular case: with the help of a mirror, the subject experiences a specular self-image, grasps in it their own expectation and the will that can be unfolded, and experiences the transformation of the specular self-image toward the expectation.</p>\n<p><strong>Broad reflection</strong> is the experience of reflection that can be formed through different media: with the help of a medium, the subject experiences a self-image that bears their own expectation and will, and, in its transformation toward the expectation, experiences the realization of the will, proficiency and its improvement, or hindrance in the course of realization. Narrow reflection is the specular case of broad reflection. The mirror remains the starting point for understanding this experiential structure.</p>\n</blockquote>",
+    "definitionNo": "2.6",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-6"
+  },
+  "definition:2.7": {
+    "term": "Definition 2.7",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.7 (Subject and medium).</strong></p>\n<p>The <strong>subject</strong> is the one who has experience in the activity under analysis. <strong>Media</strong> are the conditions and resources by means of which the subject experiences the self-image and its transformation, including the body, tools, symbols, and environmental feedback relevant in the activity, and the knowledge, memory, and acquired operations that the subject brings into the activity. One and the same thing can be both a medium and an object of operation. Whether it serves as a medium has to be recognized from its role in the experience.</p>\n<p>According to the way a medium participates in the activity, a distinction can be drawn:</p>\n<ul>\n<li><p><strong>Interactive media</strong>: media that participate in the self-image through the subject’s interaction with, and feedback from, external objects, environments, or processes in the current activity. Examples include code being investigated, a running test system, and a die rolling on a table.</p></li>\n<li><p><strong>Possessive media</strong>: conditions and resources that have <em>accessibility</em> and <em>exclusivity</em> of use for the subject in the current activity, and are therefore brought into it as already held, directly available to be called upon and directed, without repeated negotiation with external processes or others not already at the subject’s disposal. They include the body, knowledge, memory, imagination, acquired operations, and the foundational capacities supporting reflection. They can also include tools and implements carried by the subject or exclusively accessible at the time, such as glasses being worn, a familiar personal tool, or personal notes available for immediate consultation. “Possession” names this relation of accessibility and exclusive command in the current activity. It does not mean legal property ownership, nor does it deny the external or social origins of these resources.</p></li>\n</ul>\n<p>This distinction describes how media participate in activity. It neither coincides with the active or passive character of transformation nor follows a boundary between the mentally internal and the physically external. The same implement can participate as a possessive medium when it is accessible at any moment and under the subject’s exclusive command, and interactively when its use requires waiting for external feedback or dealing with external conditions. Both ways often participate in the same self-image.</p>\n</blockquote>",
+    "definitionNo": "2.7",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-7"
+  },
+  "definition:2.8": {
+    "term": "Definition 2.8",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.8 (Functional experience in the self-image).</strong></p>\n<p>The <strong>self-image</strong> is the subject’s experience of the relevant parts of an activity as a whole of themselves. Its <strong>expectation</strong> is the subject’s grasp of how this whole ought to be presented or to change, so that the current state and its changes have a distinction of better and worse, of success and failure. Its <strong>will</strong> is the potential for action within it that is grasped as unfoldable by the subject. <strong>Clarity</strong> describes the degree to which the parts of the self-image, and the functional experience within them, fuse into one. It includes two factors: the integrity of the medium, and the smoothness with which the parts connect and follow one another. <strong>Direct readiness</strong> describes the degree to which the corresponding action is already prepared and can be taken up directly. The two are related, and they are not the same (see Definitions 2.1, 2.2, and 2.4).</p>\n</blockquote>",
+    "definitionNo": "2.8",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-8"
+  },
+  "definition:2.9": {
+    "term": "Definition 2.9",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.9 (Transformation and the ways it unfolds).</strong></p>\n<p><strong>Transformation</strong> is the change, relative to the expectation, that the subject experiences in the self-image, including advance, departure, correction, and hindrance.</p>\n<ul>\n<li><p><strong>Active</strong> transformation: a change the subject experiences as one they themselves are initiating or guiding, for example deliberately revising a sentence.</p></li>\n<li><p><strong>Passive</strong> transformation: a change the subject receives and takes into their own activity, for example the surfacing of a memory of itself.</p></li>\n</ul>\n<p>The ground of the distinction is how the change is experienced as unfolding. It is not whether the change is effortful. Active and passive can alternate in one and the same activity, and they can be connected respectively with media of different ways of participating (see Definition 2.7).</p>\n</blockquote>",
+    "definitionNo": "2.9",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-9"
+  },
+  "definition:2.10": {
+    "term": "Definition 2.10",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.10 (A structured analysis of broad reflection).</strong></p>\n<p>A structured analysis of broad reflection takes the subject’s experience as its starting point, and distinguishes five connected aspects: <strong>medium, self-image, transformation, proficiency, and improvement</strong>. The medium takes part in the formation of the self-image. The self-image bears expectation and will. Its change relative to the expectation constitutes transformation. Proficiency describes the quality of the transformation, and improvement describes a rise in that quality. Clarity describes the degree of unity of the self-image in experience. The framework is used to analyse the impression of applying intelligence. That these relations hold in experience is not, by itself, a confirmation that the corresponding application of intelligence, or a rise in ability, has objectively occurred.</p>\n</blockquote>",
+    "definitionNo": "2.10",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-10"
+  },
+  "definition:2.11": {
+    "term": "Definition 2.11",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 2.11 (Integrity of the medium, and the impression of hindrance).</strong></p>\n<p>The <strong>integrity of the medium</strong> is the degree to which a medium, relative to a concrete activity, maintains the conditions that support the relevant presentation, operation, and feedback. It concerns interactive media, and it also concerns possessive media such as the knowledge and the operations the subject holds, and the basic abilities that support the experience of reflection. The integrity of the medium, and the <strong>smoothness</strong> with which the parts connect and follow one another in experience, are the two factors in the analysis of <strong>clarity</strong>. The integrity of the corresponding basic abilities must be sufficient to support the unfolding of that kind of experience of reflection.</p>\n<p>The <strong>impression of hindrance</strong> is the subject’s experience of feeling that they have already grasped the expectation and the corresponding operation, and that they cannot smoothly realize the will with the help of the present medium. It does not by itself establish the objective cause of the hindrance, and it does not guarantee that the corresponding ability is in fact complete.</p>\n</blockquote>",
+    "definitionNo": "2.11",
+    "chapter": 2,
+    "source": "02-the-experience-of-reflection.html#english-definition-2-11"
+  },
+  "definition:3.1": {
+    "term": "Definition 3.1",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 3.1 (Other and bearer).</strong></p>\n<p>An <em>other</em> is the experiencing subject’s designation of a party, other than the self, that appears as another party in experience.</p>\n<p>A <em>bearer</em> is the person, technical system, or other entity in reality to which an image of another self corresponds. The formation of an image of another self does not guarantee that any such real correspondent exists.</p>\n</blockquote>",
+    "definitionNo": "3.1",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-1"
+  },
+  "definition:3.2": {
+    "term": "Definition 3.2",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 3.2 (Resonance).</strong></p>\n<p><strong>Resonance</strong> is a performance in which, in the relevant respect of the activity, the subject realizes, through their own body or other media, the will presented in an <strong>image of another self</strong> that they hold, and measures the goodness, badness, success, and failure of the performance by the expectation that image carries. The continuous unfolding of this respect still depends on guidance by the image of another self, and has not yet become the subject’s own will, which the subject can grasp directly and continue.</p>\n<p>The <strong>image of another self</strong> here is an image of activity that the subject holds in their own experience, carrying an expectation and a will as they appear from the other’s side. It is not identical with the other’s own experience, and it does not require that the other be actually present or really exist.</p>\n</blockquote>",
+    "definitionNo": "3.2",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-2"
+  },
+  "definition:3.3": {
+    "term": "Definition 3.3",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 3.3 (Primary resonance and secondary resonance).</strong></p>\n<p><strong>Primary resonance</strong> is resonance in which the subject first experiences, through an image of another self, an expectation and a will ascribed to the other, and then, by following them, unfolds the corresponding reflection and transformation of their own. In this relation of formation, the image of another self draws out the corresponding reflection and transformation. It is not produced by that occasion of reflection, or by the transformation in that occasion of cooperation.</p>\n<p><strong>Secondary resonance</strong> is resonance in which the subject forms an image of another self in the transformation of their own reflection or of cooperation, and then follows the expectation and will in it that are experienced as the other’s. The formation of the image of another self, and the further following of that image, are phases that can be distinguished. Merely recognizing the other’s expectation and will is not enough to confirm that secondary resonance has occurred.</p>\n<p>What the two distinguish is the <strong>relation of formation</strong> between the image of another self and the relevant reflection and transformation. They do not distinguish the strength of the resonance, the level of the subject’s ability, or whether the bearer is present. “Before” and “after” are relative to the performance under analysis. They do not require that the image never appeared before, and they do not stipulate the two as stages that must be passed through in order.</p>\n</blockquote>",
+    "definitionNo": "3.3",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-3"
+  },
+  "definition:3.4": {
+    "term": "Definition 3.4",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 3.4 (Departure, alignment, and misalignment).</strong></p>\n<ul>\n<li>A <em>departure</em> is a concrete step or result, as the subject experiences it, that differs from the way of proceeding the subject was prepared to take and from the unfolding of that way. Recognizing a departure does not presuppose that an image of another self has been formed, and the difference alone does not confirm that an other’s expectation and will are present in it.</li>\n<li><em>Alignment</em> is a relation in which the subject, in a concrete respect, experiences the expectation and will carried by an image of another self as agreeing with the corresponding expectation and will in the self-image. It does not require the two parties to use exactly the same operational steps, or require the subject to complete the other’s work independently of cooperation. By adjusting their own expectation and will, the subject can incorporate the other’s dependable readiness into the self-image, so that the previous misalignment disappears. <a href=\"04-defining-super-ai.html\">Chapter 4</a> will call this relation, in which activity continues to depend on the other’s contribution, <em>concession</em>.</li>\n<li><em>Misalignment</em> is a relation in which the subject, in a concrete respect, experiences the expectation or will carried by an image of another self as disagreeing with the corresponding expectation or will in the self-image. Misalignment itself does not decide which party is superior, and it is not the same as the failure of some performance.</li>\n</ul>\n<p>Departure compares the performance presented with the readiness the subject already had. Alignment and misalignment compare the functional contents of two images in experience. A departure therefore need not constitute a misalignment. It may also realize an agreeing expectation by a different way of proceeding. These concepts describe relations the subject experiences. They do not, by themselves, confirm the expectation and will of the real bearer.</p>\n</blockquote>",
+    "definitionNo": "3.4",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-4"
+  },
+  "definition:3.5": {
+    "term": "Definition 3.5",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 3.5 (Cooperation).</strong></p>\n<p><strong>Cooperation</strong> is a kind of reflection in which what the other does takes part in the subject’s activity of directing itself toward the subject’s own expectation and unfolding the subject’s own will, and undertakes part of the transformation that unfolds along that expectation and will. The undertaking includes operations the subject has already mastered, and also undertakings in a process of improvement such as diagnosis and adjustment. It does not require the subject to have mastered the concrete procedure in advance.</p>\n<p>This definition starts from the subject’s own experience. It does not require in advance that the two parties have a common goal, and it does not confirm in advance that the other likewise has the experience of reflection. Some contributions in the activity may also go beyond the readiness the subject already had, so that the subject goes on to form an image of another self, or enters secondary resonance.</p>\n</blockquote>",
+    "definitionNo": "3.5",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-5"
+  },
+  "definition:3.6": {
+    "term": "Definition 3.6",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 3.6 (Impression of intelligence originating in cooperation).</strong></p>\n<p>The <strong>impression of intelligence originating in cooperation</strong> is the subject’s impression, in the immediate experience of that occasion of cooperation, that understanding and guidance originate independently from some other S, beyond the subject’s already available readiness.</p>\n<p>“Originating” names a relation of source in which intelligent guidance stands out in the present experience as independent of one’s existing course. It does not mean that intelligence itself is created only at this moment. Nor does it deny that, in other situations, social convention, analogy with fellow humans, or retrospective inference can support attributing intelligence to a cooperator who thinks as we do. The impression occurs in the cooperator’s own experience. It does not directly present the other’s inner experience or independently establish the real bearer’s actual intelligence.</p>\n</blockquote>",
+    "definitionNo": "3.6",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-6"
+  },
+  "definition:3.7": {
+    "term": "Definition 3.7",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 3.7 (Experiential testimony and the experiential testifier).</strong></p>\n<p><em>Experiential testimony</em> is a report that a reporter offers to others and claims, taking cooperation in which the reporter themselves participated as the stated ground, concerning the experience of intelligence originating and the corresponding judgment of attribution. The reporter bears responsibility for its clarification and correction. “Experience” restricts the content the report concerns. It does not guarantee in advance that the experience stated actually occurred. Along the path of originating-intelligence attribution on which this chapter focuses, the report concerns whether and how six experiential conditions appear: the self-image in one’s own reflection, the image of another self, actual correspondence, the undertaking of automation, image misalignment, and partial superiority. It includes relevant affirmations, denials, and withheld judgments. Within this, the media, expectation, will, and transformation stated in the part concerning the self-image provide a ground for recognizing the type of experience the report concerns. Whether the several contents are complete, qualified, and sufficient to support an attribution still has to be checked separately.</p>\n<p>An <em>experiential testifier</em> is a participant who provides and claims the report above and bears the corresponding responsibility for it. The testifier is located here by the relation of reporting. The testifier is not defined as a subject already determined to have experience. Merely relaying another’s report does not make the relayer the source of that report of their own cooperation. The status of testifier does not guarantee that the testimony is true, qualified, or sufficient to support entitlement. The capacity and qualification to testify need a practical ground that can be checked, including the ability to explain the cooperation participated in, to distinguish a record of direct participation from relay or conjecture, to answer questions, and to bear responsibility for clarification and correction. Qualification to testify does not depend on first proving that the testifier has experience, and it does not, in the other direction, establish the existence of consciousness or experience.</p>\n</blockquote>",
+    "definitionNo": "3.7",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-7"
+  },
+  "definition:3.8": {
+    "term": "Definition 3.8",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 3.8 (The community of experiential testimony and its domain).</strong></p>\n<p>A <em>community of experiential testimony</em> is a community formed by experiential testifiers who, in the relevant practice, cooperate with a candidate bearer, whose work depends on the corresponding contribution, and who are able to exchange, compare, and assess one another’s testimony. The members’ connection comes from the relevant practice and from the assessment of testimony. It does not depend on an agreed attribution of intelligence having already been formed.</p>\n<p>The <em>community’s domain of experience</em> is the range of types of reflection and of experience of cooperation that the community is able to compare and assess through the relevant practice and the exchange of testimony. A <em>testimony’s domain of experience</em> is the range of these types of experience that some piece of testimony actually concerns. Types are recognized on the basis of the connected contents of the self-image and of the image of another self in the report. The former states the media, expectation, will, and transformation described. The latter states how the other’s direction and contribution take part in the reflection of one’s own that is described. What is recognized is the experiential structure the report concerns. Membership in a type does not, in the reverse direction, confirm that the reporter has the corresponding experience. Tasks and situations help to locate these experiences. The same task name is not enough, by itself, to treat the experiential grounds as the same. Members need not have exactly the same domain of experience, and a single piece of testimony does not thereby cover the whole domain of the community.</p>\n</blockquote>",
+    "definitionNo": "3.8",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-8"
+  },
+  "definition:3.9": {
+    "term": "Definition 3.9",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 3.9 (Intelligence within a domain).</strong></p>\n<p>A bearer <strong>has intelligence in the categorical sense defined in this work</strong> if and only if a community of experiential testimony whose relevant work depends on cooperation with it (see Definition 3.8) confers and maintains its <strong>title of intelligence</strong>, during the period under discussion, within a specified <strong>category</strong> and <strong>domain of common experience</strong>.</p>\n<p>The community uses, as the ground of this conferral, the testimony it takes to be sufficient, qualified, and of appropriate independence and weight. The testimony of direct cooperation that supports the conferral reports how the testifier, on the basis of their own cooperation and of the experiential conditions stated, attributes intelligence to a concrete bearer. The testifier bears responsibility for the report. Argument 3.1 provides a reference for the analysis of these experiential conditions. Neither responsibility for the report nor the community’s adoption guarantees that the experience stated actually occurred. The community accepts these testimonies as a continuing attribution of intelligence to the bearer, and thereby recognizes its standing. “Continuing” means that the attribution extends beyond a single encounter, not that it holds permanently once conferred. Its scope and continuation must be reassessed as relations of cooperation and subsequent evidence change.</p>\n<p>A bearer may be a person, a system, a locatable organizational entity such as an institution, or another participant grasped in cooperation as the bearer of an image of another self. It is not presupposed here that the bearer itself has the experience of reflection. The impressions and testimony that support the title may still be mistaken, and the title does not directly confer permission to deploy or to use.</p>\n</blockquote>",
+    "definitionNo": "3.9",
+    "chapter": 3,
+    "source": "03-cooperation-resonance-and-the-community-induction-of-intelligence-attribution.html#english-definition-3-9"
+  },
+  "definition:4.1": {
+    "term": "Definition 4.1",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 4.1 (The socio-phenomenal definition of intelligence).</strong></p>\n<p>Within a specified community, domain, and period of relations in common practice, a bearer possesses <em>intelligence</em> in the practical sense if and only if, through contributions produced by its own capacities and mechanisms, it has <strong>warranted standing of intelligence attribution</strong>. The <em>socio-phenomenal account</em> thus explicates intelligence as relational standing grounded in the bearer’s capacities.</p>\n<p>Two distinctions belong to this definition. First, <strong>warranted attributive standing differs from a community’s actual enthusiasm or rejection</strong>: unchecked praise does not constitute intelligence, while contributions excluded through prejudice can still satisfy the conditions for warranted standing. Second, <strong>attributive standing differs from the underlying capacities considered in isolation</strong>: internal structure and causal potential provide the material basis of contributions and do not change when external records are lost. What unifies these heterogeneous capacities as intelligence in a domain is their support for a standing as a source of understanding and guidance that withstands scrutiny in common practice.</p>\n</blockquote>",
+    "definitionNo": "4.1",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-1"
+  },
+  "definition:4.2": {
+    "term": "Definition 4.2",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 4.2 (The socio-phenomenal definition of artificial intelligence).</strong></p>\n<p>In the proposed socio-phenomenal definition, <em>artificial intelligence</em> is a bearer formed through making that possesses the intelligence standing proposed in Definition 4.1 within a specified community and domain. The relational definition of intelligence standing and artificial origin are the proposal’s two components.</p>\n<ol type=\"1\">\n<li><strong>Intelligence standing:</strong> through its contributions, the bearer has the warranted standing of intelligence attribution proposed in Definition 4.1 within the specified community and domain.</li>\n<li><strong>Artificial origin:</strong> the bearer’s formation as that object depends on processes of making, such as design, engineering, programming, training, or construction, without requiring that all its properties and performances were foreseen. This restricts its mode of formation, does not evaluate performance quality, and does not confer intelligence directly from origin.</li>\n</ol>\n</blockquote>",
+    "definitionNo": "4.2",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-2"
+  },
+  "definition:4.3": {
+    "term": "Definition 4.3",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 4.3 (The imitation game: three-party human–machine discrimination).</strong></p>\n<p>In this section, the <em>imitation game</em> is a written question-and-answer evaluation involving an interrogator, a human respondent, and an artificial system. The interrogator does not know the respondents’ identities, can question both and follow up on answers, and finally judges which is human. The system attempts to have its answers identified as human. The result is the interrogator’s identity judgment; imitation performance can be measured by the proportion of trials in which the system is selected as human.</p>\n</blockquote>",
+    "definitionNo": "4.3",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-3"
+  },
+  "definition:4.4": {
+    "term": "Definition 4.4",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 4.4 (The cooperation game).</strong></p>\n<p>The <em>cooperation game</em> is a practice organized around concrete work, examining how another’s contribution enters one’s own reflection, forms an impression of intelligence originating, and becomes a basis for attribution. It is called a game because simulated cooperation can also be arranged for evaluation, obtaining experiential testimony for intelligence attribution and community induction without directly undertaking real production. Starting from their self-image, participants ask four connected questions:</p>\n<ol type=\"1\">\n<li><strong>What was carried?</strong> Which transformations in one’s reflection did the other realize? This can continue a prepared operation or carry the work of finding, comparing, and improving methods.</li>\n<li><strong>What direction appeared?</strong> How are the relevant expectation and will attributed to the other, and where do they misalign with one’s original readiness? Different steps or unexpected results require this analysis before they can be understood as another’s guidance.</li>\n<li><strong>How did one follow or choose?</strong> How did the participant respond, enter resonance in some aspects, and continue independently judging, rejecting, or adjusting in others?</li>\n<li><strong>What comparison grounds attribution?</strong> In which aspects did the direction supply appropriate expectations or possibilities of realization previously beyond the participant’s grasp? What materials support the judgment, and where does its scope end?</li>\n</ol>\n<p>These questions organize inquiry into attribution and its necessary experiential conditions. The checklist itself is not a sufficient procedure for forming an impression or making a correct attribution. Answers entering community judgment still require identification of report origins, qualification assessment, content checks, and induction under §§3.5–3.6.</p>\n</blockquote>",
+    "definitionNo": "4.4",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-4"
+  },
+  "definition:4.5": {
+    "term": "Definition 4.5",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 4.5 (Superior intelligence within a domain).</strong></p>\n<p>Within a specified community and domain, a bearer already possessing intelligence standing has <em>superior intelligence within a domain</em>, relative to specified members and important aspects, if and only if its contributions in those aspects are warrantedly judged better than the corresponding members’ contributions, and it can carry the work involved in those comparisons.</p>\n<p>This relation holds for specified members and aspects and generally forms only a partial order. A bearer can surpass particular members in some important aspects, or surpass different members in different aspects, without surpassing every relevant member in every aspect important to the work.</p>\n</blockquote>",
+    "definitionNo": "4.5",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-5"
+  },
+  "definition:4.6": {
+    "term": "Definition 4.6",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 4.6 (Concession).</strong></p>\n<p><em>Concession</em> is the relation in which a member facing misalignment between their self-image and an image of another ceases to insist that their original readiness is sufficient in the relevant aspects, adjusts expectation and will from their own side, incorporates the other’s dependable contribution into their self-image so the images align in those aspects, and continues activity through reliance on that contribution.</p>\n<p>Alignment here means being able to expect what the other expects and will its readiness, incorporating its dependable contribution into one’s activity. “Catching up” in this sense occurs between the relevant images. It does not mean equal independent capacity or require completing the same work outside cooperation. Concession extends as far as the relevant reliance. Automation and dependence change if members go further and actually take over the work previously entrusted to the other; merely being able to perform independently does not mean they have ceased relying. Misalignment can disappear during continuing concession, before any such change of work allocation.</p>\n</blockquote>",
+    "definitionNo": "4.6",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-6"
+  },
+  "definition:4.7": {
+    "term": "Definition 4.7",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 4.7 (Superintelligence).</strong></p>\n<p>Under the socio-phenomenal definition, <em>superintelligence</em>, relative to a specified community, domain, and target period, is a bearer already possessing artificial-intelligence standing under Definition 4.2 that meets the following conditions under the specified tasks:</p>\n<ol type=\"1\">\n<li><strong>Comprehensive superiority within the domain:</strong> in every aspect important to the work, its contributions are warrantedly judged better than those of every relevant community member.</li>\n<li><strong>Reliable capacity to carry the relevant activity:</strong> its capacities and the evidence supporting them establish its ability reliably to carry the activity’s principal transformations, including diagnosis and improvement where applicable.</li>\n</ol>\n<p>This defines an upper comparative standing across all relevant members and important aspects. Actual delegated authority and the extent of actual concession are not defining conditions. With comparison objects, members’ readiness, and grounds unchanged, full delegation versus advisory use does not itself change standing. If later concession stably eliminates relevant misalignment, or system and task conditions change, current standing must be reassessed. Comprehensive superiority also presupposes current intelligence standing; advantages in independent capacity alone cannot maintain it, and a past title does not guarantee permanence.</p>\n</blockquote>",
+    "definitionNo": "4.7",
+    "chapter": 4,
+    "source": "04-defining-super-ai.html#english-definition-4-7"
+  },
+  "definition:5.1": {
+    "term": "Definition 5.1",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 5.1 (Consumerist prosperity).</strong></p>\n<p><em>Consumerist prosperity</em> is a condition of living in which individuals can continue obtaining and using abundant goods and services even without securing their consumption through their own work. The occurrence and continuation of diverse experiences have ample material support, and there are ample opportunities for the elimination of pain and for enjoyment.</p>\n</blockquote>",
+    "definitionNo": "5.1",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-1"
+  },
+  "definition:5.2": {
+    "term": "Definition 5.2",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 5.2 (Expectation and will of living).</strong></p>\n<p><strong>Expectation of living</strong> is the grasp, within a self-image of living, of how life should unfold, qualifying its course and changes as good or bad. <strong>Will of living</strong> is the action potential grasped within that self-image as the subject’s own to unfold. Both can concern short or long horizons: the former ends with the natural conclusion of the present experience; the latter takes the person’s lifespan as its scope and concerns continuing life across situations.</p>\n</blockquote>",
+    "definitionNo": "5.2",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-2"
+  },
+  "definition:5.3": {
+    "term": "Definition 5.3",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 5.3 (Pain and enjoyment: functional qualities of experience).</strong></p>\n<p>This chapter defines <strong><em>pain</em></strong> and <strong><em>enjoyment</em></strong> as two <em>functional qualities of experience</em> within a short horizon. Through their respective roles within experience, they make experience lived as bad or good:</p>\n<ul>\n<li><strong>Pain</strong> has a phenomenal function described as a <em>point of unavoidable attention</em>: attention contracts toward a felt locus of pain that the subject finds difficult to disregard. This may be a bodily location or a matter difficult to put out of mind.</li>\n<li><strong>Enjoyment</strong> has a phenomenal function described as a <em>line of non-accidental attendance</em>: within a felt temporal continuity, attendance is maintained along the unfolding experience; continuing the experience itself feels good, inclining the subject to participate further along its course.</li>\n</ul>\n<p>Both can occur without reflection or resonance becoming experiential content, and both can accompany those experiences.</p>\n</blockquote>",
+    "definitionNo": "5.3",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-3"
+  },
+  "definition:5.4": {
+    "term": "Definition 5.4",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 5.4 (Self-identity).</strong></p>\n<p><strong><em>Self-identity</em></strong> is the continuing practical organization of a person’s bodily, material, cognitive, affective, normative, and relational <em>possessions</em>. Particular activities bring selected possessions into reflection as media of a self-image, helping constitute what the person expects and is ready to do. Their organization can persist through change, contain partial conflicts, and include capacities not currently exercised. It is neither an image continuously present to consciousness nor a fixed inventory of skills.</p>\n</blockquote>",
+    "definitionNo": "5.4",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-4"
+  },
+  "definition:5.5": {
+    "term": "Definition 5.5",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 5.5 (Grounded introspection).</strong></p>\n<p><em>Grounded introspection</em> is reflection on self-identity grounded in particular experience. Drawing on traces forming or retained in experience, and on accessible possessive media such as memory, knowledge, and action readiness, the subject examines the activity’s relation to self-identity: which accessible possessions it exercised, maintained, enlarged, or changed—including bodily proficiency, usable tools, memories, habits, knowledge, judgment standards, and cooperative relationships—and how these changes enter subsequent living. Grounded introspection may accompany the original activity or occur retrospectively. Through its transformation, the subject can experience and qualify the activity’s contribution to identity, arriving at new understanding, correction, or plans. <em>Qualification</em> of contribution is one possible result of the process.</p>\n</blockquote>",
+    "definitionNo": "5.5",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-5"
+  },
+  "definition:5.6": {
+    "term": "Definition 5.6",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 5.6 (Significance and worth: introspective qualities of experience).</strong></p>\n<p><em>Significance</em> and <em>worth</em> are two good <em>introspective qualities of experience</em> concerning living within a long horizon. In grounded introspection, a person connects an activity with self-identity and feels and qualifies its contribution to continuing life. Significance and worth are the qualities the evaluated experience thereby presents.</p>\n<ul>\n<li><strong>Significance:</strong> The person feels that possessive media deployable in reflection—not only knowledge and discrimination but bodily proficiency, usable tools and places, memories, operational habits, judgment standards, and other accessible possessions—are maintained or enlarged, enabling continuing understanding, judgment, action, and subsequent living. The activity is experienced as significant through its contribution to these constituents. This includes new acquisitions, learning, and enrichment as well as familiar activities keeping existing media usable.</li>\n<li><strong>Worth:</strong> The person feels their judgment and action readiness needed and relied upon in cooperation, helping others realize their expectation and will and thereby maintaining or developing relational support within self-identity. In the relevant aspect and situation, expectation or readiness grasped in the self-image is superior to that in the experienced image of another, or becomes so through cooperation, making the subject’s intelligent contribution dependable support for the other. This comparison concerns the cooperator’s existing expectation and readiness at that step; it does not require superiority to every available cooperator or system. Cooperative experience is felt as having worth through this relied-upon contribution and the understanding, trust, and readiness for further participation it forms.</li>\n</ul>\n<p>Grounded introspection may accompany the relevant reflection or cooperation or occur retrospectively. One activity can have significance and worth and also be enjoyable. Experiencing these qualities can give reasons for continuing participation.</p>\n</blockquote>",
+    "definitionNo": "5.6",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-6"
+  },
+  "definition:5.7": {
+    "term": "Definition 5.7",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 5.7 (Ego and egoistic introspection).</strong></p>\n<p><em>Ego</em> is a more abstract organization of self-identity gradually formed as experiential traces, qualities, and identity inputs become connected in continuing life. It connects experiences and their goodness or badness across activities with the possessive media, relationships, and commitments deployed, enabling a subject to grasp across particular activities what matters, how they can act, and how they are ready to continue living. It can ground egoistic introspection and change with new experience and reflection.</p>\n<p><em>Egoistic introspection</em> is reflection, based on this organization, on the unfolding of one’s life and its possible arrangements. The subject brings traces of pain, enjoyment, significance, and worth together with available possessive media, relationships, and commitments into a self-image, qualifies different arrangements as good or bad, and grasps possibilities they are ready to realize. Through this reflection, they can choose activities to continue or change, plan participation, and revise priorities. It can concern immediate arrangements or long-horizon living beyond the present episode. “Egoistic” refers to ego in this sense, not selfishness.</p>\n</blockquote>",
+    "definitionNo": "5.7",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-7"
+  },
+  "definition:5.8": {
+    "term": "Definition 5.8",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 5.8 (Repositioning).</strong></p>\n<p><em>Repositioning</em> is a new plan for investing oneself, formed and attempted after important contributions of former activities to identity are disrupted, in order to continue living. The subject reallocates time, attention, abilities, and relationships, choosing activities to continue, change, or enter, to maintain and develop self-identity and form contributions others can rely on. Investment can occur in paid work or in learning, care, creation, and unpaid cooperation. Repositioning aims to continue sources of significance and worth; its success depends on actual participation supplying the corresponding support.</p>\n</blockquote>",
+    "definitionNo": "5.8",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-8"
+  },
+  "definition:5.9": {
+    "term": "Definition 5.9",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 5.9 (The harm of losing-self).</strong></p>\n<p>The <em>harm of losing-self</em> is an actual setback to long-horizon expectation and will of living caused by interrupted important identity support without adequate replacement. It can affect qualification of life’s goodness or badness, available action readiness, or both; it may be partial, temporary, or progressively deeper. It does not require all skills to disappear or a collapsing cycle already to exist.</p>\n<p><em>Harming another</em> means bringing about such an actual setback to another’s interests through one’s conduct, including establishing or maintaining arrangements.</p>\n<p>The <em>harm of losing-self caused by superintelligence deployment</em> examined here occurs when others deploy artificial superintelligence and reorganize work, cooperation, or other activities, interrupting important identity support that repositioning fails to continue, thereby causing the stated actual setback to long-horizon expectation or will. Where this causal connection holds, the relevant deployment and organizational conduct harms those affected.</p>\n</blockquote>",
+    "definitionNo": "5.9",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-9"
+  },
+  "definition:5.10": {
+    "term": "Definition 5.10",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 5.10 (Identity under inflation and identity inflation).</strong></p>\n<p><em>Identity under inflation</em> is a situation in which subjects retain intact knowledge, abilities, tools, and relational readiness, but widespread deployment of superior, accessible intelligent supply and continuing transfer of principal judgments and operations reduce opportunities to use these possessions in judgment, trial and error, and mutual support. Contributions to identity maintenance and development are diluted without adequate new support. When common deployment and organizational arrangements spread this dilution across domains and compress the overall space for repositioning, <em>identity inflation</em> occurs.</p>\n</blockquote>",
+    "definitionNo": "5.10",
+    "chapter": 5,
+    "source": "05-prosperity-and-losing-self.html#english-definition-5-10"
+  },
+  "definition:6.1": {
+    "term": "Definition 6.1",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 6.1 (Natural conditions).</strong> In this section’s broad sense, <em>natural conditions</em> are the set of conditions that support and constrain a subject’s experience of reflection as its given premises. Their support and limits must be identified in relation to the subject’s current ego organization, the constituents of self-identity actually brought into the activity, and the expectation and will of this reflection. They include body and capacities, objects and knowledge, the material environment and the laws governing its operation, and institutional rules and cooperative arrangements. Some enter reflection as media possessed by the subject; others affect those media’s accessibility, operation, and modes of participation.</p>\n</blockquote>",
+    "definitionNo": "6.1",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-1"
+  },
+  "definition:6.2": {
+    "term": "Definition 6.2",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 6.2 (Transforming nature).</strong> <em>Transforming nature</em> occurs when a subject, proceeding from their identity inputs and the participation they seek, makes natural conditions previously presupposed by reflection (see <a href=\"#definition-6-1\">Definition 6.1</a>) into objects of further reflection: incorporating their possible changes into the self-image, qualifying them through expectation, and attempting to change them through will that can unfold. This continues the earlier concept of transformation, emphasizing a change in the conditions’ status relative to the subject’s reflection. Imagining a change in conditions, possessing readiness to bring it about, and actually changing them must still be distinguished.</p>\n</blockquote>",
+    "definitionNo": "6.2",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-2"
+  },
+  "definition:6.3": {
+    "term": "Definition 6.3",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 6.3 (The yearning to transform nature).</strong> <em>The yearning to transform nature</em> is an expectation formed in egoistic introspection, directed toward cherished possibilities of living, that the constituents of one’s self-identity and the conditions supporting and limiting them should become otherwise. The subject hopes thereby to become a certain kind of participant and live accordingly, even without yet grasping action potential capable of realizing these changes.</p>\n<p>The anticipated life has concrete content in ego and self-identity: what kind of person the subject hopes to become, which capacities, media, and relationships they hope to possess, and what continuing participation these would support. <em>Expectation</em> makes possible changes in these constituents and conditions felt as better. When the subject consequently wishes to change existing conditions, this expectation can enter reflection as <em>yearning</em> even without a definite <em>will</em> capable of accomplishing the transformation. Will concerns action potential already grasped as available for the subject to unfold. Yearning can therefore precede the corresponding will and guide the search for, and development of, readiness to bring about change.</p>\n</blockquote>",
+    "definitionNo": "6.3",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-3"
+  },
+  "definition:6.4": {
+    "term": "Definition 6.4",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 6.4 (Alienation and the alienating cycle of life).</strong></p>\n<p><em>Alienation</em> occurs when a subject, proceeding from a new organization of ego and new pursuits of self-identity, experiences existing natural conditions as conflicting with the life they anticipate and consequently seeks to reconstruct their former living conditions. This process includes experienced estrangement and can, through actually changing, replacing, or relinquishing the relevant constituents, replace or overturn the former organization of life. Natural conditions retain the broad sense of <a href=\"#definition-6-1\">Definition 6.1</a>, including body and experiential capacities, material environment, relationships, and institutional arrangements. The definition leaves the evaluation of reconstruction open; whether it improves human living is considered below.</p>\n<p>The <em>alienating cycle of life</em> is a mutually reinforcing process: new participation contributes significance and worth; its experiential traces, qualities, and identity inputs enter ego and change the subject’s expectations of further life. Existing natural conditions can then be felt to conflict with the pursuit of self-identity, forming a yearning to reconstruct living conditions. After acquiring the relevant action readiness, the subject changes conditions and undertakes new participation. New gains enter ego in turn, making further reconstruction worth pursuing. If this feedback continues, the bodily constitution, relationships, and participation arrangements that previously supported life can gradually be replaced. The former life loses the conditions for continuing to unfold, while a new organization of life forms through the process.</p>\n</blockquote>",
+    "definitionNo": "6.4",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-4"
+  },
+  "definition:6.5": {
+    "term": "Definition 6.5",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 6.5 (Artificial human).</strong> An <em>artificial human</em> is a human subject who changes the constitution of their body and experiential capacities through engineering and thereby reorganizes continuing self-identity and life. The emphasis is on changes in the subject’s own constitution. Merely replacing external tools, adjusting rules, or forming a relationship with AI is insufficient to constitute an artificial human in this sense.</p>\n</blockquote>",
+    "definitionNo": "6.5",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-5"
+  },
+  "definition:6.6": {
+    "term": "Definition 6.6",
+    "definition": "",
+    "definitionHtml": "<blockquote class=\"callout\">\n<p><strong>Definition 6.6 (The paradox of the artificial human).</strong> <em>The paradox of the artificial human</em> is a predicament among improved living, continuation of the former self, and formation of artificial subjects. The same transition produces a welcomed new life through technology, cooperation, and institutional arrangements while reorganizing self-identity, natural conditions, and ego, thereby also rewriting the grounds for qualifying life as good or bad. Later endorsement cannot make the entire transition self-justifying; earlier preferences’ rejection has no final priority merely because it comes first. The person’s valid refusal of a particular transformation is still respected. The resulting questions of identity and subject standing have two levels:</p>\n<ul>\n<li><p><strong>First level (continuing self-realization and the overturning of the former self):</strong> significant self-realization that meets normative requirements can gradually remove the bodily, relational, and ego constituents through which the former self unfolds, separating continued biological life, continuation of practical organization, and preservation of psychological continuity. Biological survival and functional continuation cannot alone answer what of the former self is preserved. Where psychological continuity breaks, who bears improvement and loss, and whether personal numerical identity persists, require renewed justification.</p></li>\n<li><p><strong>Second level (sufficient simulation and actual possession of an artificial ego):</strong> once an ego simulation continuously operating to support extensive concession jointly satisfies the realization conditions of <a href=\"#argument-6-1\">Argument 6.1</a>, the simulated individual actually possesses functional experience, reflection, continuing self-identity, and introspective organization, and undertakes practices of significance and worth. An auxiliary organization serving the original subject thereby becomes a new functional individual with living arrangements of its own. Its origin as “simulation” cannot cancel established functional relations, while functional possession does not directly settle phenomenal consciousness, numerical identity with the original person, or particular rights and responsibilities.</p></li>\n</ul>\n</blockquote>",
+    "definitionNo": "6.6",
+    "chapter": 6,
+    "source": "06-yearning-and-the-artificial-human.html#english-definition-6-6"
+  }
+}

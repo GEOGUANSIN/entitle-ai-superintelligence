@@ -54,7 +54,7 @@ Grounding the definition in relational standing and a defeasible checking framew
 
 
 <figure class="plate" id="fig-4.1">
-<img src="../figures/fig-4.1.png" width="2300" height="1660" alt="Figure 4.1. A relational definition of intelligence: two bridges, tests by counterexample, and a division of research">
+<img src="../figures/en/fig-4.1.svg" width="2300" height="1660" alt="Figure 4.1. A relational definition of intelligence: two bridges, tests by counterexample, and a division of research">
 <figcaption><span class="fignum">Figure 4.1</span> A relational definition of intelligence: two bridges, tests by counterexample, and a division of research</figcaption>
 </figure>
 
@@ -464,7 +464,7 @@ A harder test need not have a clearer interpretation. Shieber's criticism of ear
 
 
 <figure class="plate" id="fig-4.2">
-<img src="../figures/fig-4.2.png" width="2200" height="1415" alt="Figure 4.2. From Turing’s imitation game to the cooperation game: what a superhuman advantage does under different procedures">
+<img src="../figures/en/fig-4.2.svg" width="2200" height="1415" alt="Figure 4.2. From Turing’s imitation game to the cooperation game: what a superhuman advantage does under different procedures">
 <figcaption><span class="fignum">Figure 4.2</span> From Turing’s imitation game to the cooperation game: what a superhuman advantage does under different procedures</figcaption>
 </figure>
 
@@ -806,7 +806,7 @@ Bostrom defines superintelligence through substantial cognitive outperformance a
 
 
 <figure class="plate" id="fig-4.3">
-<img src="../figures/fig-4.3.png" width="2200" height="1550" alt="Figure 4.3. Superiority within a domain, superintelligence, and concession: comparative standing and three practical connections">
+<img src="../figures/en/fig-4.3.svg" width="2200" height="1550" alt="Figure 4.3. Superiority within a domain, superintelligence, and concession: comparative standing and three practical connections">
 <figcaption><span class="fignum">Figure 4.3</span> Superiority within a domain, superintelligence, and concession: comparative standing and three practical connections</figcaption>
 </figure>
 

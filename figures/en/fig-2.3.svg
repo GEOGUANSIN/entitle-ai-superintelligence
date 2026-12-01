@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150mm" height="95.22mm" viewBox="0 0 920 584" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Figure 2.3. Why broad reflection is necessary for the impression of applying one’s own intelligence: diagram of Argument 2.3</title>
+  <desc id="desc">English edition. Why broad reflection is necessary for the impression of applying one’s own intelligence: diagram of Argument 2.3. Full labels are available in the adjacent text transcript.</desc>
+  <rect x="0" y="0" width="920" height="584" fill="#FFFFFF" stroke="none" stroke-width="1.3" />
+  <rect x="22" y="14" width="876" height="36" rx="18" fill="#F8F9F8" stroke="#CBD5D8" stroke-width="1.2" />
+  <text x="460" y="37" font-family="Arial, Helvetica, sans-serif" font-size="11.4" font-weight="600" font-style="normal" fill="#4E606A" text-anchor="middle">Scope (P0): any subject's present impression “I am applying intelligence”; expectation and will are one's own, in any medium or domain</text>
+  <path d="M 120 134 C 240 62, 680 62, 775 130" fill="none" stroke="#1B6268" stroke-width="2.1" stroke-linecap="round" />
+  <polygon points="775.0,130.0 766.3,128.6 769.8,126.3 770.9,122.2" fill="#1B6268" />
+  <rect x="190" y="60" width="540" height="30" rx="15" fill="#ECF5F5" stroke="#1B6268" stroke-width="1.5" />
+  <text x="460" y="80" font-family="Arial, Helvetica, sans-serif" font-size="9.117" font-weight="bold" font-style="normal" fill="#12464B" text-anchor="middle">Transitivity P5 + Lemma L4 ⟹ broad reflection is necessary for the present impression of applying one's own intelligence</text>
+  <rect x="22" y="134" width="196" height="134" rx="10" fill="#FFFFFF" stroke="#1C2830" stroke-width="1.7" />
+  <text x="120" y="162" font-family="Arial, Helvetica, sans-serif" font-size="10.762" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Impression of applying intelligence</text>
+  <text x="120" y="186" font-family="Arial, Helvetica, sans-serif" font-size="8.392" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">Presently feeling “I am applying intelligence”</text>
+  <line x1="38" y1="200" x2="202" y2="200" stroke="#CBD5D8" stroke-width="1.0" stroke-linecap="round" />
+  <text x="120" y="222" font-family="Arial, Helvetica, sans-serif" font-size="10.6" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">Experientially grasping a performance</text>
+  <text x="120" y="241" font-family="Arial, Helvetica, sans-serif" font-size="10.6" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">and its current unfolding</text>
+  <line x1="218" y1="201" x2="316" y2="201" stroke="#1B6268" stroke-width="2.4" stroke-linecap="round" />
+  <polygon points="316.0,201.0 308.4,204.8 309.9,201.0 308.4,197.2" fill="#1B6268" />
+  <rect x="230" y="166" width="74" height="24" rx="12" fill="#FBF5E8" stroke="#966F2C" stroke-width="1.2" />
+  <text x="267" y="183" font-family="Arial, Helvetica, sans-serif" font-size="10.756" font-weight="600" font-style="normal" fill="#966F2C" text-anchor="middle">Premise P2</text>
+  <text x="267" y="222" font-family="Arial, Helvetica, sans-serif" font-size="10.0" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">with P1</text>
+  <text x="267" y="238" font-family="Arial, Helvetica, sans-serif" font-size="10.4" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">yields Lemma L1</text>
+  <rect x="318" y="134" width="224" height="134" rx="10" fill="#FFFFFF" stroke="#1B6268" stroke-width="1.7" />
+  <text x="430" y="162" font-family="Arial, Helvetica, sans-serif" font-size="15.0" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Functional experience</text>
+  <text x="430" y="185" font-family="Arial, Helvetica, sans-serif" font-size="10.708" font-weight="normal" font-style="normal" fill="#1C2830" text-anchor="middle">Performance toward one's own expectation,</text>
+  <text x="430" y="203" font-family="Arial, Helvetica, sans-serif" font-size="10.082" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">through one's will, with success and failure</text>
+  <line x1="336" y1="216" x2="524" y2="216" stroke="#CBD5D8" stroke-width="1.0" stroke-linecap="round" />
+  <text x="430" y="238" font-family="Arial, Helvetica, sans-serif" font-size="10.3" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">Direct continuation / exploratory adjustment /</text>
+  <text x="430" y="255" font-family="Arial, Helvetica, sans-serif" font-size="10.3" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">passive following and waiting / hindrance</text>
+  <line x1="542" y1="201" x2="640" y2="201" stroke="#1B6268" stroke-width="2.4" stroke-linecap="round" />
+  <polygon points="640.0,201.0 632.4,204.8 633.9,201.0 632.4,197.2" fill="#1B6268" />
+  <rect x="554" y="166" width="74" height="24" rx="12" fill="#FBF5E8" stroke="#966F2C" stroke-width="1.2" />
+  <text x="591" y="183" font-family="Arial, Helvetica, sans-serif" font-size="10.756" font-weight="600" font-style="normal" fill="#966F2C" text-anchor="middle">Premise P4</text>
+  <text x="591" y="222" font-family="Arial, Helvetica, sans-serif" font-size="10.0" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">with P3</text>
+  <text x="591" y="238" font-family="Arial, Helvetica, sans-serif" font-size="10.4" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">yields L2, L3</text>
+  <rect x="642" y="128" width="256" height="146" rx="10" fill="#ECF5F5" stroke="#1B6268" stroke-width="2.0" />
+  <text x="770" y="155" font-family="Arial, Helvetica, sans-serif" font-size="11.076" font-weight="bold" font-style="normal" fill="#12464B" text-anchor="middle">Broad reflection (P3 identification conditions)</text>
+  <rect x="656" y="168" width="228" height="42" rx="6" fill="#FFFFFF" stroke="#3F878D" stroke-width="1.2" />
+  <text x="770" y="186" font-family="Arial, Helvetica, sans-serif" font-size="10.4" font-weight="600" font-style="normal" fill="#1C2830" text-anchor="middle">L2: a self-image supported by media,</text>
+  <text x="770" y="202" font-family="Arial, Helvetica, sans-serif" font-size="8.82" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">bearing expectation and will (one's activity as a whole)</text>
+  <rect x="656" y="218" width="228" height="42" rx="6" fill="#FFFFFF" stroke="#3F878D" stroke-width="1.2" />
+  <text x="770" y="236" font-family="Arial, Helvetica, sans-serif" font-size="8.831" font-weight="600" font-style="normal" fill="#1C2830" text-anchor="middle">L3: self-image transformed relative to expectation;</text>
+  <text x="770" y="252" font-family="Arial, Helvetica, sans-serif" font-size="7.946" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">qualities of unfolding will (fluency / readiness / improvement)</text>
+  <line x1="267" y1="246" x2="267" y2="304" stroke="#966F2C" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3" />
+  <polygon points="267.0,304.0 264.2,298.4 267.0,299.5 269.8,298.4" fill="#966F2C" />
+  <polyline points="591.0,246.0 591.0,286.0 682.0,286.0 682.0,304.0" fill="none" stroke="#966F2C" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3" />
+  <line x1="682" y1="296" x2="682" y2="304" stroke="#966F2C" stroke-width="1.5" stroke-linecap="round" />
+  <polygon points="682.0,304.0 679.2,298.4 682.0,299.5 684.8,298.4" fill="#966F2C" />
+  <rect x="22" y="306" width="430" height="138" rx="9" fill="#FBF5E8" stroke="#D2B882" stroke-width="1.3" />
+  <circle cx="44" cy="330" r="8.2" fill="#FFFFFF" stroke="#B24C34" stroke-width="1.6" />
+  <line x1="40.228" y1="326.228" x2="47.772" y2="333.772" stroke="#B24C34" stroke-width="1.9" stroke-linecap="round" />
+  <line x1="40.228" y1="333.772" x2="47.772" y2="326.228" stroke="#B24C34" stroke-width="1.9" stroke-linecap="round" />
+  <text x="60" y="335" font-family="Arial, Helvetica, sans-serif" font-size="12.339" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="start">Testing substantive premise P2: remove all functional experience</text>
+  <text x="42" y="362" font-family="Arial, Helvetica, sans-serif" font-size="8.92" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="start">• Only an accidental outcome or externally moved hand remains; no unfolding or following of one's will</text>
+  <text x="42" y="385" font-family="Arial, Helvetica, sans-serif" font-size="9.109" font-weight="600" font-style="normal" fill="#B24C34" text-anchor="start">• “I am applying intelligence” cannot then be distinguished from “something happens to me”</text>
+  <rect x="38" y="400" width="398" height="32" rx="6" fill="#FFFFFF" stroke="#D2B882" stroke-width="1.0" />
+  <text x="237" y="420" font-family="Arial, Helvetica, sans-serif" font-size="8.39" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">Skilled action need not rehearse rules; expectation and possible next actions still operate in experience</text>
+  <rect x="468" y="306" width="430" height="138" rx="9" fill="#FBF5E8" stroke="#D2B882" stroke-width="1.3" />
+  <circle cx="490" cy="330" r="8.2" fill="#FFFFFF" stroke="#B24C34" stroke-width="1.6" />
+  <line x1="486.228" y1="326.228" x2="493.772" y2="333.772" stroke="#B24C34" stroke-width="1.9" stroke-linecap="round" />
+  <line x1="486.228" y1="333.772" x2="493.772" y2="326.228" stroke="#B24C34" stroke-width="1.9" stroke-linecap="round" />
+  <text x="506" y="335" font-family="Arial, Helvetica, sans-serif" font-size="12.4" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="start">Testing substantive premise P4: remove the unified self-image</text>
+  <text x="488" y="362" font-family="Arial, Helvetica, sans-serif" font-size="9.692" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="start">• Only isolated code characters, fragments of know-how, or arriving external outcomes remain</text>
+  <text x="488" y="385" font-family="Arial, Helvetica, sans-serif" font-size="8.841" font-weight="600" font-style="normal" fill="#B24C34" text-anchor="start">• Without “I am handling this problem” as a whole, expectation and possible will have no bearer</text>
+  <rect x="484" y="400" width="398" height="32" rx="6" fill="#FFFFFF" stroke="#D2B882" stroke-width="1.0" />
+  <text x="683" y="420" font-family="Arial, Helvetica, sans-serif" font-size="9.115" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">Replacing it with “intention” still requires explaining skilled, unfamiliar, and hindered experience</text>
+  <line x1="22" y1="458" x2="898" y2="458" stroke="#CBD5D8" stroke-width="1.2" stroke-linecap="round" />
+  <text x="460" y="480" font-family="Arial, Helvetica, sans-serif" font-size="12.6" font-weight="bold" font-style="normal" fill="#1C2830" text-anchor="middle">Limits: do not infer in either direction between impression and actual application (§2.6, §2.8)</text>
+  <rect x="22" y="492" width="430" height="76" rx="8" fill="#FBF0EC" stroke="#D8917E" stroke-width="1.3" />
+  <rect x="36" y="503" width="168" height="26" rx="13" fill="#FFFFFF" stroke="#D8917E" stroke-width="1.1" />
+  <text x="120" y="520" font-family="Arial, Helvetica, sans-serif" font-size="8.19" font-weight="600" font-style="normal" fill="#1C2830" text-anchor="middle">An application impression or reflection</text>
+  <line x1="208" y1="516" x2="262" y2="516" stroke="#B24C34" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="4 3" />
+  <polygon points="262.0,516.0 255.9,519.0 257.1,516.0 255.9,513.0" fill="#B24C34" />
+  <circle cx="233" cy="516" r="6.8" fill="#FFFFFF" stroke="#B24C34" stroke-width="1.6" />
+  <line x1="229.872" y1="512.872" x2="236.128" y2="519.128" stroke="#B24C34" stroke-width="1.9" stroke-linecap="round" />
+  <line x1="229.872" y1="519.128" x2="236.128" y2="512.872" stroke="#B24C34" stroke-width="1.9" stroke-linecap="round" />
+  <rect x="266" y="503" width="172" height="26" rx="13" fill="#FFFFFF" stroke="#B24C34" stroke-width="1.2" />
+  <text x="352" y="520" font-family="Arial, Helvetica, sans-serif" font-size="7.254" font-weight="600" font-style="normal" fill="#B24C34" text-anchor="middle">Actual application of the relevant intelligence</text>
+  <text x="237" y="552" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" font-style="normal" fill="#4E606A" text-anchor="middle">Examples: a lucky six felt as skill; pasted code working without understanding its principle</text>
+  <rect x="468" y="492" width="430" height="76" rx="8" fill="#F8F9F8" stroke="#4E606A" stroke-width="1.3" />
+  <rect x="482" y="503" width="162" height="26" rx="13" fill="#FFFFFF" stroke="#4E606A" stroke-width="1.1" />
+  <text x="563" y="520" font-family="Arial, Helvetica, sans-serif" font-size="9.351" font-weight="600" font-style="normal" fill="#1C2830" text-anchor="middle">Actual application of intelligence</text>
+  <line x1="648" y1="516" x2="702" y2="516" stroke="#B24C34" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="4 3" />
+  <polygon points="702.0,516.0 695.9,519.0 697.1,516.0 695.9,513.0" fill="#B24C34" />
+  <circle cx="673" cy="516" r="6.8" fill="#FFFFFF" stroke="#B24C34" stroke-width="1.6" />
+  <line x1="669.872" y1="512.872" x2="676.128" y2="519.128" stroke="#B24C34" stroke-width="1.9" stroke-linecap="round" />
+  <line x1="669.872" y1="519.128" x2="676.128" y2="512.872" stroke="#B24C34" stroke-width="1.9" stroke-linecap="round" />
+  <rect x="706" y="503" width="178" height="26" rx="13" fill="#FFFFFF" stroke="#1B6268" stroke-width="1.2" />
+  <text x="795" y="520" font-family="Arial, Helvetica, sans-serif" font-size="7.093" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">Necessarily having that impression or reflection</text>
+  <text x="683" y="552" font-family="Arial, Helvetica, sans-serif" font-size="7.926" font-weight="600" font-style="normal" fill="#12464B" text-anchor="middle">Even if AI lacks phenomenal consciousness, this argument does not exclude its actually applying intelligence</text>
+</svg>

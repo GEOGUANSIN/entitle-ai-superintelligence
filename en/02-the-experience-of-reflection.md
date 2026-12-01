@@ -115,7 +115,7 @@ The impression of applying intelligence also has to be distinguished from the se
 
 
 <figure class="plate" id="fig-2.1">
-<img src="../figures/fig-2.1.png" width="2300" height="1295" alt="Figure 2.1. Grooming before a mirror: stepwise calculation and layered choices of will in the specular self-image">
+<img src="../figures/en/fig-2.1.svg" width="2300" height="1295" alt="Figure 2.1. Grooming before a mirror: stepwise calculation and layered choices of will in the specular self-image">
 <figcaption><span class="fignum">Figure 2.1</span> Grooming before a mirror: stepwise calculation and layered choices of will in the specular self-image</figcaption>
 </figure>
 
@@ -420,7 +420,7 @@ They are therefore not five feelings that must appear separately, and they are n
 
 
 <figure class="plate" id="fig-2.2">
-<img src="../figures/fig-2.2.png" width="2200" height="1580" alt="Figure 2.2. From narrow reflection to broad reflection: stripping conditions, and one structure of five facets">
+<img src="../figures/en/fig-2.2.svg" width="2200" height="1580" alt="Figure 2.2. From narrow reflection to broad reflection: stripping conditions, and one structure of five facets">
 <figcaption><span class="fignum">Figure 2.2</span> From narrow reflection to broad reflection: stripping conditions, and one structure of five facets</figcaption>
 </figure>
 
@@ -470,7 +470,7 @@ The next section develops active and passive transformation and the integrity of
 
 
 <figure class="plate" id="fig-2.3">
-<img src="../figures/fig-2.3.png" width="2300" height="1460" alt="Figure 2.3. Why broad reflection is necessary for the impression of applying one’s own intelligence: diagram of Argument 2.3">
+<img src="../figures/en/fig-2.3.svg" width="2300" height="1460" alt="Figure 2.3. Why broad reflection is necessary for the impression of applying one’s own intelligence: diagram of Argument 2.3">
 <figcaption><span class="fignum">Figure 2.3</span> Why broad reflection is necessary for the impression of applying one’s own intelligence: diagram of Argument 2.3</figcaption>
 </figure>
 
@@ -554,7 +554,7 @@ Looking back over the cases of this section, passive reception, active sorting, 
 
 
 <figure class="plate" id="fig-2.4">
-<img src="../figures/fig-2.4.png" width="2200" height="1315" alt="Figure 2.4. Four combinations of reflective steps, and the boundary between unfamiliarity and hindrance">
+<img src="../figures/en/fig-2.4.svg" width="2200" height="1315" alt="Figure 2.4. Four combinations of reflective steps, and the boundary between unfamiliarity and hindrance">
 <figcaption><span class="fignum">Figure 2.4</span> Four combinations of reflective steps, and the boundary between unfamiliarity and hindrance</figcaption>
 </figure>
 

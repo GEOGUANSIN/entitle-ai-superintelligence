@@ -394,6 +394,7 @@ body.book a.enter {
   color: #1c1a17;
   border-bottom: 1px solid #1c1a17;
 }
+body.book .pdf-menu > summary { display: block; }
 body.book .pdf-menu > summary::before { content: none; }
 body.book .pdf-menu > a {
   min-width: 0;
@@ -532,3 +533,17 @@ a.footnote-ref { cursor: pointer; }
 .card-body p { margin: 0.35em 0; }
 .card-en, .card-meta, .card-wait { color: #6f675e; }
 .card-en { font-family: Palatino, Georgia, serif; }
+
+/* Reading aids: unobtrusive progress, keyboard access, and local bookmarks. */
+:focus-visible { outline: 2px solid #77552e; outline-offset: 4px; }
+.skip-reading { position: fixed; top: 12px; left: 12px; z-index: 10000; padding: 10px 16px; background: #fff; color: #1c1a17; transform: translateY(-200%); }
+.skip-reading:focus { transform: translateY(0); }
+.reading-progress { position: fixed; top: 0; left: 0; width: 100%; height: 3px; z-index: 900; border: 0; appearance: none; background: transparent; pointer-events: none; }
+.reading-progress::-webkit-progress-bar { background: transparent; }
+.reading-progress::-webkit-progress-value { background: #77552e; }
+.reading-progress::-moz-progress-bar { background: #77552e; }
+.resume-reading { display: block; margin-top: 18px; font-size: 1rem; text-underline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { .reading-progress, .skip-reading, .resume-reading { display: none; } }
+
+html[lang="en"] figure.plate figcaption::after { content: " · Click to enlarge"; }

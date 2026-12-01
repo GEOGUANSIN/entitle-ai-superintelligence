@@ -2,23 +2,11 @@
 
 English synchronized on 29 November 2026 with the current Chinese manuscript. Definition and argument numbers follow that manuscript.
 
-> 莊子與惠子遊於濠梁之上。
->
-> 莊子曰：鯈魚出遊從容，是魚樂也。
->
-> 惠子曰：子非魚，安知魚之樂？
->
-> 莊子曰：子非我，安知我不知魚之樂？
->
-> [...]
->
-> — 《庄子·秋水》, excerpt from the base text of 《南华真经注疏》 on Shidian Guji.
->
 > Zhuangzi and Huizi were strolling along the dam of the Hao River when Zhuangzi said, "See how the minnows come out and dart around where they please! That's what fish really enjoy!" Huizi said, "You're not a fish—how do you know what fish enjoy?" Zhuangzi said, "You're not I, so how do you know that I don't know what fish enjoy?"
 >
 > [...]
 >
-> — Burton Watson, trans., *The Complete Works of Zhuangzi*, the same excerpt. The later exchange is omitted.
+> — Burton Watson, trans., *The Complete Works of Zhuangzi*, excerpt. The later exchange is omitted.
 
 ## 3.1. From one's own reflection to an impression of another's intelligence
 
@@ -222,7 +210,7 @@ Chapter 2 showed how one's own reflection brings an impression of applying intel
 
 
 <figure class="plate" id="fig-3.1">
-<img src="../figures/fig-3.1.png" width="2300" height="1510" alt="Figure 3.1. How resonance and cooperation organize experience, and the order of primary and secondary resonance">
+<img src="../figures/en/fig-3.1.svg" width="2300" height="1510" alt="Figure 3.1. How resonance and cooperation organize experience, and the order of primary and secondary resonance">
 <figcaption><span class="fignum">Figure 3.1</span> How resonance and cooperation organize experience, and the order of primary and secondary resonance</figcaption>
 </figure>
 
@@ -305,7 +293,7 @@ These tests separately constrain “misalignment of direction” and “partial 
 
 
 <figure class="plate" id="fig-3.2">
-<img src="../figures/fig-3.2.png" width="2300" height="1630" alt="Figure 3.2. Four necessary experiential conditions for attributing intelligence to another in direct cooperation: diagram of Argument 3.1">
+<img src="../figures/en/fig-3.2.svg" width="2300" height="1630" alt="Figure 3.2. Four necessary experiential conditions for attributing intelligence to another in direct cooperation: diagram of Argument 3.1">
 <figcaption><span class="fignum">Figure 3.2</span> Four necessary experiential conditions for attributing intelligence to another in direct cooperation: diagram of Argument 3.1</figcaption>
 </figure>
 
@@ -583,7 +571,7 @@ Within this assessment scheme, introduce two evidential reference sets independe
 
 
 <figure class="plate" id="fig-3.3">
-<img src="../figures/fig-3.3.png" width="2300" height="1735" alt="Figure 3.3. Community induction: screening testimony, the weighted support ratio, and conservation of weight">
+<img src="../figures/en/fig-3.3.svg" width="2300" height="1735" alt="Figure 3.3. Community induction: screening testimony, the weighted support ratio, and conservation of weight">
 <figcaption><span class="fignum">Figure 3.3</span> Community induction: screening testimony, the weighted support ratio, and conservation of weight</figcaption>
 </figure>
 

@@ -160,7 +160,7 @@ This concept of alienation can also be compared with existing theories. Marx exa
 
 
 <figure class="plate" id="fig-6.1">
-<img src="../figures/fig-6.1.png" width="2300" height="1775" alt="Figure 6.1. Broad natural conditions and the alienating cycle of life">
+<img src="../figures/en/fig-6.1.svg" width="2300" height="1775" alt="Figure 6.1. Broad natural conditions and the alienating cycle of life">
 <figcaption><span class="fignum">Figure 6.1</span> Broad natural conditions and the alienating cycle of life</figcaption>
 </figure>
 
@@ -222,7 +222,7 @@ From artificial humans through super AI-led institutions to the age of superinte
 
 
 <figure class="plate" id="fig-6.2">
-<img src="../figures/fig-6.2.png" width="2300" height="1740" alt="Figure 6.2. The artificial human, super-AI institutions, and the age of superintelligence: reconstruction of the person, the institution, and shared conditions of life">
+<img src="../figures/en/fig-6.2.svg" width="2300" height="1740" alt="Figure 6.2. The artificial human, super-AI institutions, and the age of superintelligence: reconstruction of the person, the institution, and shared conditions of life">
 <figcaption><span class="fignum">Figure 6.2</span> The artificial human, super-AI institutions, and the age of superintelligence: reconstruction of the person, the institution, and shared conditions of life</figcaption>
 </figure>
 
@@ -378,7 +378,7 @@ Section 6.6 pursues this path: when concession reaches into self-identity and eg
 
 
 <figure class="plate" id="fig-6.3">
-<img src="../figures/fig-6.3.png" width="2300" height="2105" alt="Figure 6.3. The evaluative problem across a transition, the anthropological presuppositions of ethics, and the check for same-source epistemic dependence in concession">
+<img src="../figures/en/fig-6.3.svg" width="2300" height="2105" alt="Figure 6.3. The evaluative problem across a transition, the anthropological presuppositions of ethics, and the check for same-source epistemic dependence in concession">
 <figcaption><span class="fignum">Figure 6.3</span> The evaluative problem across a transition, the anthropological presuppositions of ethics, and the check for same-source epistemic dependence in concession</figcaption>
 </figure>
 
@@ -534,7 +534,7 @@ The next section returns to objections concerning alienation, voluntariness, and
 
 
 <figure class="plate" id="fig-6.4">
-<img src="../figures/fig-6.4.png" width="2300" height="2160" alt="Figure 6.4. Two layers of the artificial-human paradox in metaphysical identity: separated relations of persistence, complete concession, and the layered realization of a simulated subject">
+<img src="../figures/en/fig-6.4.svg" width="2300" height="2160" alt="Figure 6.4. Two layers of the artificial-human paradox in metaphysical identity: separated relations of persistence, complete concession, and the layered realization of a simulated subject">
 <figcaption><span class="fignum">Figure 6.4</span> Two layers of the artificial-human paradox in metaphysical identity: separated relations of persistence, complete concession, and the layered realization of a simulated subject</figcaption>
 </figure>
 
